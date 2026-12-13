@@ -1,0 +1,2651 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261212155241R2CS6L</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202612121552415ZA44Y</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Detectives digitales por Torreperogil: conocemos nuestro pueblo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Raquel Carmona de la Torre </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Recurso educativo dirigido al alumnado de 4.º de Educación Primaria para desarrollar la competencia digital mediante la investigación del patrimonio, la historia y las tradiciones de Torreperogil. El proyecto fomenta el aprendizaje cooperativo, la búsqueda crítica de información, la seguridad digital, el respeto a los derechos de autor y la elaboración de una guía digital como producto final.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797160056997</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c9c428b4-200e-4ddb-aaaa-e8652d25ddc9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c9c428b4-200e-4ddb-aaaa-e8652d25ddc9</odePageId>
+      <odeBlockId>block-mxkg87mq-yacknw3oz</odeBlockId>
+      <blockName>Bienvenidos, detectives de Lectópolis</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c9c428b4-200e-4ddb-aaaa-e8652d25ddc9</odePageId>
+          <odeBlockId>block-mxkg87mq-yacknw3oz</odeBlockId>
+          <odeIdeviceId>idevice-1797160162206-iqdyjypre</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><img src="{{context_path}}/content/resources/Detectives digitales en Lectópolis.png" width="1536" height="864" alt="Portada de Lectópolis con niños detectives, libros, ordenadores, lupas, mapas y las Torres Oscuras de Torreperogil. Proyecto «Detectives digitales por Torreperogil: conocemos nuestro pueblo», de los guardianes de 4.ºA." title="Lectópolis: Detectives digitales por Torreperogil" />Lectópolis: Detectives digitales por Torreperogil. Guardianes de 4.ºA.</p>
+<p style="text-align: center;">Creative Commons CC BY-SA 4.0, en la medida en que existan derechos de autor sobre el material.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797160162206-iqdyjypre","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Detectives digitales en Lectópolis.png\" width=\"1536\" height=\"864\" alt=\"Portada de Lectópolis con niños detectives, libros, ordenadores, lupas, mapas y las Torres Oscuras de Torreperogil. Proyecto «Detectives digitales por Torreperogil: conocemos nuestro pueblo», de los guardianes de 4.ºA.\" title=\"Lectópolis: Detectives digitales por Torreperogil\" />Lectópolis: Detectives digitales por Torreperogil. Guardianes de 4.ºA.</p>\n<p style=\"text-align: center;\">Creative Commons CC BY-SA 4.0, en la medida en que existan derechos de autor sobre el material.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>c9c428b4-200e-4ddb-aaaa-e8652d25ddc9</odePageId>
+          <odeBlockId>block-mxkg87mq-yacknw3oz</odeBlockId>
+          <odeIdeviceId>idevice-1797082007711-9wvgo4ncd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2><strong>Detectives digitales por Torreperogil</strong></h2>
+<p><br />¿Conocemos de verdad nuestro pueblo?<br />¡Bienvenidos, detectives!</p>
+<p>Durante los próximos días vamos a convertirnos en investigadores de nuestro propio pueblo.</p>
+<p>Nuestro reto será conocer mejor Torreperogil: sus lugares importantes, su patrimonio, sus fiestas, sus tradiciones, su naturaleza, su historia y algunas curiosidades.</p>
+<p>Pero tendremos una misión todavía más importante: aprenderemos a utilizar Internet para investigar de una forma segura y responsable.</p>
+<p>No nos servirá copiar lo primero que encontremos. Tendremos que preguntarnos qué queremos saber, elegir bien las palabras que utilizamos para buscar, comprobar si las páginas son fiables, seleccionar la información más importante y explicarla después con nuestras propias palabras.</p>
+<p>Trabajaremos en pequeños equipos y todos tendremos diferentes responsabilidades.</p>
+<p>Al terminar reuniremos nuestras investigaciones para crear entre toda la clase una:</p>
+<p><strong>GUÍA DIGITAL DE TORREPEROGIL</strong></p>
+<p>¿Preparados para comenzar la misión?</p>
+<h3>NUESTRA MISIÓN FINAL</h3>
+<p><br />Nuestro producto final será una guía digital de Torreperogil realizada por el alumnado de 4ºA.</p>
+<p>Cada equipo investigará un tema diferente relacionado con nuestro pueblo.</p>
+<p>Nuestra guía podrá contener:</p>
+<ul>
+<li>Pequeños textos escritos con nuestras propias palabras<br /></li>
+<li>Fotografías e imágenes que podamos utilizar correctamente</li>
+<li>Dibujos</li>
+<li>Mapas</li>
+<li>Curiosidades</li>
+<li>Información sobre lugares y tradiciones</li>
+<li>Las fuentes que hemos consultado.<br />Cuando todos los equipos terminen su parte, reuniremos los trabajos para crear una guía común.</li>
+</ul>
+<p>Lo importante no será solamente que nuestra guía quede bonita. También tendremos que demostrar que sabemos buscar información, comprobarla, trabajar en equipo y utilizar la tecnología de una forma responsable.</p>
+<h3><strong> </strong><br /><strong>CIUDADANOS DIGITALES SEGUROS</strong></h3>
+<p>Antes de investigar debemos recordar algunas normas.</p>
+<p><strong>Protejo mis datos</strong><br />No comparto en Internet mi dirección, teléfono, contraseñas ni otros datos personales.</p>
+<p><strong>Pienso antes de publicar</strong><br />Una fotografía, un comentario o cualquier información que publicamos puede permanecer en Internet.</p>
+<p><strong>Compruebo la información</strong><br />No todo lo que aparece en Internet es verdadero. Intento saber quién publica la información y compararla con otras fuentes.</p>
+<p><strong>Respeto a los demás</strong><br />Utilizo Internet para comunicarme de la misma forma respetuosa que utilizaría cuando hablo con alguien cara a cara.</p>
+<p><strong>Respeto el trabajo de otras personas</strong><br />Los textos, fotografías, vídeos y dibujos tienen autores.</p>
+<p>No puedo utilizar cualquier imagen simplemente porque aparezca en Internet. Utilizaremos recursos adecuados y anotaremos de dónde procede la información.</p>
+<p><strong>Si tengo un problema, intento solucionarlo</strong><br />Cuando algo no funcione:</p>
+<p>Observo qué está ocurriendo.<br />Intento una solución sencilla.<br />Pruebo otra posibilidad.<br />Pregunto a un compañero de mi equipo.<br />Si seguimos sin solucionarlo, pedimos ayuda a la maestra explicando qué hemos intentado.</p>
+<h3><br /><strong>¿CÓMO SABREMOS SI LO ESTAMOS HACIENDO BIEN?</strong></h3>
+<h6><br />Durante el proyecto no tendremos que esperar al final para saber cómo va nuestro trabajo.</h6>
+<p>Iremos revisándolo durante todo el proceso.</p>
+<p>La maestra observará cómo investigamos, cómo utilizamos las herramientas digitales, cómo trabajamos con nuestros compañeros y cómo vamos creando nuestra guía.</p>
+<p>Antes de publicar nuestro trabajo, otro equipo nos ayudará a revisarlo mediante una lista de cotejo.</p>
+<p>Nos dirán qué les ha gustado y nos harán una propuesta concreta para mejorar.</p>
+<p>Al terminar el proyecto también realizaremos una autoevaluación para pensar en todo lo que hemos aprendido y en aquello que todavía necesitamos practicar.</p>
+<p>Equivocarnos también forma parte de aprender. Lo importante será saber revisar nuestro trabajo y mejorarlo.</p>
+<h3> <br /><strong>GUÍA DIDÁCTICA</strong></h3>
+<p><br /><strong>Título:</strong> Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>
+<p><strong>Nivel:</strong> 4ºA de Educación Primaria.</p>
+<p><strong>Duración aproximada:</strong> dos semanas, organizadas en unas 6-8 sesiones.</p>
+<p><strong>Área principal</strong>: Conocimiento del Medio Natural, Social y Cultural.</p>
+<p><strong>Áreas relacionadas</strong>: Lengua Castellana y Literatura y Educación Artística.</p>
+<p><strong>Producto final</strong>: guía digital de Torreperogil elaborada cooperativamente por el alumnado.</p>
+<p>El proyecto parte del conocimiento del entorno cercano del alumnado para desarrollar tanto aprendizajes relacionados con Torreperogil y su patrimonio como la competencia digital.</p>
+<p>Las actividades están planteadas de forma progresiva. El alumnado comienza formulando preguntas, aprende a realizar búsquedas más adecuadas, compara y selecciona información, localiza lugares de su entorno, utiliza imágenes respetando su autoría, elabora contenidos digitales, revisa su trabajo y finalmente presenta el producto realizado.</p>
+<p>Se utilizarán agrupamientos flexibles y equipos cooperativos con roles rotatorios para garantizar que todo el alumnado tenga la oportunidad de buscar información, utilizar los dispositivos, escribir, organizar el trabajo y comunicar los resultados.</p>
+<p>La evaluación será continua y formativa. Se utilizarán diferentes evidencias y tres instrumentos principales: una rúbrica analítica docente, una lista de cotejo para la coevaluación entre grupos y un cuestionario de autoevaluación.</p>
+<p>Las actividades y recursos se adaptarán cuando sea necesario a las características del alumnado. Se ofrecerán instrucciones claras y secuenciadas, materiales visuales, apoyo oral, diferentes tiempos de realización y distintas formas de expresar lo aprendido.</p>
+<p>En esta página se incorporará también el documento de la Tarea 6.1 en el que se relacionan las actividades del proyecto con sus criterios de evaluación, así como los instrumentos elaborados en la Tarea 8.1.</p>
+<h3> <br /><strong>CRÉDITOS</strong></h3>
+<h5><br />Autoría</h5>
+<h4><br /><strong>Maestra Raquel Carmona</strong></h4>
+<p>CEIP Nuestra Señora de la Misericordia<br />Torreperogil (Jaén)</p>
+<p><strong>Título</strong><br /><strong>Detectives digitales por Torreperogil: conocemos nuestro pueblo</strong></p>
+<h3><strong>Descripción</strong></h3>
+<p><br />Proyecto dirigido al alumnado de 4ºA de Educación Primaria para investigar y conocer mejor Torreperogil mediante el trabajo cooperativo y el uso seguro, crítico y responsable de las tecnologías digitales.</p>
+<p>El alumnado investiga sobre su entorno, selecciona y contrasta información, utiliza recursos digitales, respeta la autoría de los contenidos y crea de forma cooperativa una guía digital sobre su pueblo.</p>
+<h3><strong>Licencia</strong></h3>
+<p>Los materiales originales elaborados para este proyecto se publican bajo licencia Creative Commons.</p>
+<p>Los recursos externos incorporados o enlazados mantienen la autoría y la licencia indicada por sus respectivos autores.</p>
+<p>En cada imagen, vídeo, audio o recurso externo utilizado se indicará su procedencia y licencia correspondiente.</p>
+<h3><strong>Archivo editable</strong></h3>
+<p><br />Desde esta página se podrá descargar el archivo fuente editable del proyecto para facilitar su reutilización y adaptación por otros docentes.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797082007711-9wvgo4ncd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2><strong>Detectives digitales por Torreperogil</strong></h2>\n<p><br />¿Conocemos de verdad nuestro pueblo?<br />¡Bienvenidos, detectives!</p>\n<p>Durante los próximos días vamos a convertirnos en investigadores de nuestro propio pueblo.</p>\n<p>Nuestro reto será conocer mejor Torreperogil: sus lugares importantes, su patrimonio, sus fiestas, sus tradiciones, su naturaleza, su historia y algunas curiosidades.</p>\n<p>Pero tendremos una misión todavía más importante: aprenderemos a utilizar Internet para investigar de una forma segura y responsable.</p>\n<p>No nos servirá copiar lo primero que encontremos. Tendremos que preguntarnos qué queremos saber, elegir bien las palabras que utilizamos para buscar, comprobar si las páginas son fiables, seleccionar la información más importante y explicarla después con nuestras propias palabras.</p>\n<p>Trabajaremos en pequeños equipos y todos tendremos diferentes responsabilidades.</p>\n<p>Al terminar reuniremos nuestras investigaciones para crear entre toda la clase una:</p>\n<p><strong>GUÍA DIGITAL DE TORREPEROGIL</strong></p>\n<p>¿Preparados para comenzar la misión?</p>\n<h3>NUESTRA MISIÓN FINAL</h3>\n<p><br />Nuestro producto final será una guía digital de Torreperogil realizada por el alumnado de 4ºA.</p>\n<p>Cada equipo investigará un tema diferente relacionado con nuestro pueblo.</p>\n<p>Nuestra guía podrá contener:</p>\n<ul>\n<li>Pequeños textos escritos con nuestras propias palabras<br /></li>\n<li>Fotografías e imágenes que podamos utilizar correctamente</li>\n<li>Dibujos</li>\n<li>Mapas</li>\n<li>Curiosidades</li>\n<li>Información sobre lugares y tradiciones</li>\n<li>Las fuentes que hemos consultado.<br />Cuando todos los equipos terminen su parte, reuniremos los trabajos para crear una guía común.</li>\n</ul>\n<p>Lo importante no será solamente que nuestra guía quede bonita. También tendremos que demostrar que sabemos buscar información, comprobarla, trabajar en equipo y utilizar la tecnología de una forma responsable.</p>\n<h3><strong> </strong><br /><strong>CIUDADANOS DIGITALES SEGUROS</strong></h3>\n<p>Antes de investigar debemos recordar algunas normas.</p>\n<p><strong>Protejo mis datos</strong><br />No comparto en Internet mi dirección, teléfono, contraseñas ni otros datos personales.</p>\n<p><strong>Pienso antes de publicar</strong><br />Una fotografía, un comentario o cualquier información que publicamos puede permanecer en Internet.</p>\n<p><strong>Compruebo la información</strong><br />No todo lo que aparece en Internet es verdadero. Intento saber quién publica la información y compararla con otras fuentes.</p>\n<p><strong>Respeto a los demás</strong><br />Utilizo Internet para comunicarme de la misma forma respetuosa que utilizaría cuando hablo con alguien cara a cara.</p>\n<p><strong>Respeto el trabajo de otras personas</strong><br />Los textos, fotografías, vídeos y dibujos tienen autores.</p>\n<p>No puedo utilizar cualquier imagen simplemente porque aparezca en Internet. Utilizaremos recursos adecuados y anotaremos de dónde procede la información.</p>\n<p><strong>Si tengo un problema, intento solucionarlo</strong><br />Cuando algo no funcione:</p>\n<p>Observo qué está ocurriendo.<br />Intento una solución sencilla.<br />Pruebo otra posibilidad.<br />Pregunto a un compañero de mi equipo.<br />Si seguimos sin solucionarlo, pedimos ayuda a la maestra explicando qué hemos intentado.</p>\n<h3><br /><strong>¿CÓMO SABREMOS SI LO ESTAMOS HACIENDO BIEN?</strong></h3>\n<h6><br />Durante el proyecto no tendremos que esperar al final para saber cómo va nuestro trabajo.</h6>\n<p>Iremos revisándolo durante todo el proceso.</p>\n<p>La maestra observará cómo investigamos, cómo utilizamos las herramientas digitales, cómo trabajamos con nuestros compañeros y cómo vamos creando nuestra guía.</p>\n<p>Antes de publicar nuestro trabajo, otro equipo nos ayudará a revisarlo mediante una lista de cotejo.</p>\n<p>Nos dirán qué les ha gustado y nos harán una propuesta concreta para mejorar.</p>\n<p>Al terminar el proyecto también realizaremos una autoevaluación para pensar en todo lo que hemos aprendido y en aquello que todavía necesitamos practicar.</p>\n<p>Equivocarnos también forma parte de aprender. Lo importante será saber revisar nuestro trabajo y mejorarlo.</p>\n<h3> <br /><strong>GUÍA DIDÁCTICA</strong></h3>\n<p><br /><strong>Título:</strong> Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>\n<p><strong>Nivel:</strong> 4ºA de Educación Primaria.</p>\n<p><strong>Duración aproximada:</strong> dos semanas, organizadas en unas 6-8 sesiones.</p>\n<p><strong>Área principal</strong>: Conocimiento del Medio Natural, Social y Cultural.</p>\n<p><strong>Áreas relacionadas</strong>: Lengua Castellana y Literatura y Educación Artística.</p>\n<p><strong>Producto final</strong>: guía digital de Torreperogil elaborada cooperativamente por el alumnado.</p>\n<p>El proyecto parte del conocimiento del entorno cercano del alumnado para desarrollar tanto aprendizajes relacionados con Torreperogil y su patrimonio como la competencia digital.</p>\n<p>Las actividades están planteadas de forma progresiva. El alumnado comienza formulando preguntas, aprende a realizar búsquedas más adecuadas, compara y selecciona información, localiza lugares de su entorno, utiliza imágenes respetando su autoría, elabora contenidos digitales, revisa su trabajo y finalmente presenta el producto realizado.</p>\n<p>Se utilizarán agrupamientos flexibles y equipos cooperativos con roles rotatorios para garantizar que todo el alumnado tenga la oportunidad de buscar información, utilizar los dispositivos, escribir, organizar el trabajo y comunicar los resultados.</p>\n<p>La evaluación será continua y formativa. Se utilizarán diferentes evidencias y tres instrumentos principales: una rúbrica analítica docente, una lista de cotejo para la coevaluación entre grupos y un cuestionario de autoevaluación.</p>\n<p>Las actividades y recursos se adaptarán cuando sea necesario a las características del alumnado. Se ofrecerán instrucciones claras y secuenciadas, materiales visuales, apoyo oral, diferentes tiempos de realización y distintas formas de expresar lo aprendido.</p>\n<p>En esta página se incorporará también el documento de la Tarea 6.1 en el que se relacionan las actividades del proyecto con sus criterios de evaluación, así como los instrumentos elaborados en la Tarea 8.1.</p>\n<h3> <br /><strong>CRÉDITOS</strong></h3>\n<h5><br />Autoría</h5>\n<h4><br /><strong>Maestra Raquel Carmona</strong></h4>\n<p>CEIP Nuestra Señora de la Misericordia<br />Torreperogil (Jaén)</p>\n<p><strong>Título</strong><br /><strong>Detectives digitales por Torreperogil: conocemos nuestro pueblo</strong></p>\n<h3><strong>Descripción</strong></h3>\n<p><br />Proyecto dirigido al alumnado de 4ºA de Educación Primaria para investigar y conocer mejor Torreperogil mediante el trabajo cooperativo y el uso seguro, crítico y responsable de las tecnologías digitales.</p>\n<p>El alumnado investiga sobre su entorno, selecciona y contrasta información, utiliza recursos digitales, respeta la autoría de los contenidos y crea de forma cooperativa una guía digital sobre su pueblo.</p>\n<h3><strong>Licencia</strong></h3>\n<p>Los materiales originales elaborados para este proyecto se publican bajo licencia Creative Commons.</p>\n<p>Los recursos externos incorporados o enlazados mantienen la autoría y la licencia indicada por sus respectivos autores.</p>\n<p>En cada imagen, vídeo, audio o recurso externo utilizado se indicará su procedencia y licencia correspondiente.</p>\n<h3><strong>Archivo editable</strong></h3>\n<p><br />Desde esta página se podrá descargar el archivo fuente editable del proyecto para facilitar su reutilización y adaptación por otros docentes.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Conocemos nuestro proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Conocemos nuestro proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Conocemos nuestro proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+      <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+      <blockName>El misterio de nuestro pueblo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+          <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+          <odeIdeviceId>idevice-1797083514956-jx3yf3sh1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Nuestro reto</strong></h3>
+<p>Durante este proyecto vamos a convertirnos en detectives digitales de Torreperogil.</p>
+<p>Partiremos de una pregunta:</p>
+<h5><strong>¿Conocemos de verdad Torreperogil y seríamos capaces de explicar nuestro pueblo a alguien que nunca ha estado aquí?</strong></h5>
+<p>Queremos conocer mejor el lugar en el que vivimos y estudiamos, pero también aprender a investigar utilizando Internet de una forma más segura y responsable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797083514956-jx3yf3sh1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Nuestro reto</strong></h3>\n<p>Durante este proyecto vamos a convertirnos en detectives digitales de Torreperogil.</p>\n<p>Partiremos de una pregunta:</p>\n<h5><strong>¿Conocemos de verdad Torreperogil y seríamos capaces de explicar nuestro pueblo a alguien que nunca ha estado aquí?</strong></h5>\n<p>Queremos conocer mejor el lugar en el que vivimos y estudiamos, pero también aprender a investigar utilizando Internet de una forma más segura y responsable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+          <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+          <odeIdeviceId>idevice-1797083667688-eywisao5b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Qué vamos a investigar?</strong></h3>
+<p>Trabajaremos en pequeños grupos y cada equipo investigará un aspecto relacionado con Torreperogil.</p>
+<p>Podremos investigar sobre:</p>
+<ul>
+<li>Monumentos y lugares importantes;</li>
+<li>Las Torres Oscuras;</li>
+<li>La Virgen de la Misericordia y su ermita;</li>
+<li>Fiestas y tradiciones;</li>
+<li>La Romería de Santiago;</li>
+<li>La naturaleza y el entorno;</li>
+<li>La historia y curiosidades de Torreperogil.</li>
+</ul>
+<p>Cada grupo tendrá diferentes responsabilidades y los roles irán cambiando para que <strong>todos podamos participar, investigar, escribir, utilizar el ordenador y explicar lo aprendido.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797083667688-eywisao5b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Qué vamos a investigar?</strong></h3>\n<p>Trabajaremos en pequeños grupos y cada equipo investigará un aspecto relacionado con Torreperogil.</p>\n<p>Podremos investigar sobre:</p>\n<ul>\n<li>Monumentos y lugares importantes;</li>\n<li>Las Torres Oscuras;</li>\n<li>La Virgen de la Misericordia y su ermita;</li>\n<li>Fiestas y tradiciones;</li>\n<li>La Romería de Santiago;</li>\n<li>La naturaleza y el entorno;</li>\n<li>La historia y curiosidades de Torreperogil.</li>\n</ul>\n<p>Cada grupo tendrá diferentes responsabilidades y los roles irán cambiando para que <strong>todos podamos participar, investigar, escribir, utilizar el ordenador y explicar lo aprendido.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+          <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+          <odeIdeviceId>idevice-1797083775012-8bu9x52xr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Cuánto durará?</strong></h3>
+<p>Este proyecto tendrá una duración aproximada de <strong>dos semanas</strong>, <strong>unas 6-8 sesiones.</strong></p>
+<p>La organización será flexible. Si necesitamos más tiempo para investigar, solucionar algún problema con los ordenadores o terminar nuestro trabajo, podremos adaptar alguna sesión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797083775012-8bu9x52xr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Cuánto durará?</strong></h3>\n<p>Este proyecto tendrá una duración aproximada de <strong>dos semanas</strong>, <strong>unas 6-8 sesiones.</strong></p>\n<p>La organización será flexible. Si necesitamos más tiempo para investigar, solucionar algún problema con los ordenadores o terminar nuestro trabajo, podremos adaptar alguna sesión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+          <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+          <odeIdeviceId>idevice-1797083966579-cecunm1y8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Qué áreas vamos a trabajar?</strong></h3>
+<h5><strong>Conocimiento del Medio Natural, Social y Cultural</strong></h5>
+<p>Será el área principal. Conoceremos mejor Torreperogil, su patrimonio, su historia, sus tradiciones y su entorno.</p>
+<h5><strong>Lengua Castellana y Literatura</strong></h5>
+<p>Leeremos información, seleccionaremos las ideas más importantes, escribiremos pequeños textos con nuestras propias palabras y explicaremos oralmente lo que hemos aprendido.</p>
+<h5><strong>Educación Artística</strong></h5>
+<p>Participaremos en la elaboración y presentación de nuestra guía final.</p>
+<h5><strong>Competencia digital</strong></h5>
+<p>Durante todo el proyecto aprenderemos a buscar, seleccionar, comprobar y organizar información utilizando diferentes recursos digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797083966579-cecunm1y8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Qué áreas vamos a trabajar?</strong></h3>\n<h5><strong>Conocimiento del Medio Natural, Social y Cultural</strong></h5>\n<p>Será el área principal. Conoceremos mejor Torreperogil, su patrimonio, su historia, sus tradiciones y su entorno.</p>\n<h5><strong>Lengua Castellana y Literatura</strong></h5>\n<p>Leeremos información, seleccionaremos las ideas más importantes, escribiremos pequeños textos con nuestras propias palabras y explicaremos oralmente lo que hemos aprendido.</p>\n<h5><strong>Educación Artística</strong></h5>\n<p>Participaremos en la elaboración y presentación de nuestra guía final.</p>\n<h5><strong>Competencia digital</strong></h5>\n<p>Durante todo el proyecto aprenderemos a buscar, seleccionar, comprobar y organizar información utilizando diferentes recursos digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+          <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+          <odeIdeviceId>idevice-1797084049702-x5003e7yp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Qué vamos a aprender?</strong></h3>
+<p>Al finalizar el proyecto queremos ser capaces de:</p>
+<ul>
+<li>Conocer mejor Torreperogil y algunos de sus lugares y tradiciones;</li>
+<li>Pensar qué información necesitamos buscar;</li>
+<li>Utilizar palabras clave para realizar búsquedas;</li>
+<li>Comprobar si una página puede ser adecuada y fiable;</li>
+<li>Comparar información de diferentes fuentes;</li>
+<li>Seleccionar solamente la información importante;</li>
+<li>Explicar lo aprendido con nuestras propias palabras;</li>
+<li>Respetar la autoría de textos e imágenes;</li>
+<li>Utilizar Internet de forma segura y responsable;</li>
+<li>Trabajar en equipo y respetar los diferentes roles;</li>
+<li>Intentar solucionar pequeños problemas tecnológicos antes de pedir ayuda;</li>
+<li>Ser cada vez más autónomos cuando utilizamos la tecnología.</li>
+</ul>
+<p>Todo lo que vayamos aprendiendo nos ayudará a completar nuestra gran misión: <strong>crear entre todos una guía digital de Torreperogil.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084049702-x5003e7yp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Qué vamos a aprender?</strong></h3>\n<p>Al finalizar el proyecto queremos ser capaces de:</p>\n<ul>\n<li>Conocer mejor Torreperogil y algunos de sus lugares y tradiciones;</li>\n<li>Pensar qué información necesitamos buscar;</li>\n<li>Utilizar palabras clave para realizar búsquedas;</li>\n<li>Comprobar si una página puede ser adecuada y fiable;</li>\n<li>Comparar información de diferentes fuentes;</li>\n<li>Seleccionar solamente la información importante;</li>\n<li>Explicar lo aprendido con nuestras propias palabras;</li>\n<li>Respetar la autoría de textos e imágenes;</li>\n<li>Utilizar Internet de forma segura y responsable;</li>\n<li>Trabajar en equipo y respetar los diferentes roles;</li>\n<li>Intentar solucionar pequeños problemas tecnológicos antes de pedir ayuda;</li>\n<li>Ser cada vez más autónomos cuando utilizamos la tecnología.</li>\n</ul>\n<p>Todo lo que vayamos aprendiendo nos ayudará a completar nuestra gran misión: <strong>crear entre todos una guía digital de Torreperogil.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4gez-6wavgc186</odePageId>
+          <odeBlockId>block-mxkh4imm-k9a0uko9y</odeBlockId>
+          <odeIdeviceId>idevice-1797158695405-t8p2t3jug</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4><a href="{{context_path}}/content/resources/Comenzamos nuestro proyecto.pdf" title="Comenzamos nuestro proyecto.pdf">Consultar la presentación y descripción completa del proyecto (PDF).</a></h4>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797158695405-t8p2t3jug","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4><a href=\"{{context_path}}/content/resources/Comenzamos nuestro proyecto.pdf\" title=\"Comenzamos nuestro proyecto.pdf\">Consultar la presentación y descripción completa del proyecto (PDF).</a></h4>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName> Nuestra misión final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> Nuestra misión final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> Nuestra misión final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+      <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+      <blockName>El gran reto: crear nuestra guía digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084193546-ayroj1fn8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Nuestra misión final</strong></h3>
+<p>Durante este proyecto vamos a trabajar como auténticos <strong>detectives digitales de Torreperogil.</strong></p>
+<p>Nuestra gran misión será crear entre todos:</p>
+<h5><strong>UNA GUÍA DIGITAL DE TORREPEROGIL</strong></h5>
+<p>Esta guía estará realizada por el alumnado de <strong>4.ºA </strong>y servirá para explicar nuestro pueblo a una persona que no lo conozca.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084193546-ayroj1fn8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Nuestra misión final</strong></h3>\n<p>Durante este proyecto vamos a trabajar como auténticos <strong>detectives digitales de Torreperogil.</strong></p>\n<p>Nuestra gran misión será crear entre todos:</p>\n<h5><strong>UNA GUÍA DIGITAL DE TORREPEROGIL</strong></h5>\n<p>Esta guía estará realizada por el alumnado de <strong>4.ºA </strong>y servirá para explicar nuestro pueblo a una persona que no lo conozca.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084375450-pj7328h36</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Cómo vamos a hacerlo?</strong></h3>
+<p>Trabajaremos en pequeños grupos.</p>
+<p>Cada equipo investigará un aspecto diferente de Torreperogil y preparará una parte de la guía.</p>
+<p>Los roles irán cambiando para que todos tengamos la oportunidad de:</p>
+<ul>
+<li>buscar información</li>
+<li>utilizar el ordenador</li>
+<li>leer y seleccionar las ideas importantes</li>
+<li>escribir</li>
+<li>buscar imágenes adecuadas</li>
+<li>organizar el trabajo</li>
+<li>explicar nuestras conclusiones</li>
+</ul>
+<p>Al terminar, reuniremos el trabajo de todos los equipos para crear una única guía de nuestra clase.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084375450-pj7328h36","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Cómo vamos a hacerlo?</strong></h3>\n<p>Trabajaremos en pequeños grupos.</p>\n<p>Cada equipo investigará un aspecto diferente de Torreperogil y preparará una parte de la guía.</p>\n<p>Los roles irán cambiando para que todos tengamos la oportunidad de:</p>\n<ul>\n<li>buscar información</li>\n<li>utilizar el ordenador</li>\n<li>leer y seleccionar las ideas importantes</li>\n<li>escribir</li>\n<li>buscar imágenes adecuadas</li>\n<li>organizar el trabajo</li>\n<li>explicar nuestras conclusiones</li>\n</ul>\n<p>Al terminar, reuniremos el trabajo de todos los equipos para crear una única guía de nuestra clase.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084661633-42rb9sbnm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Una regla muy importante</strong></h3>
+<p>Ser detectives digitales no significa copiar lo primero que encontramos en Internet.</p>
+<p>Antes de utilizar una información tendremos que preguntarnos:</p>
+<h6><strong>¿Qué quiero saber?</strong></h6>
+<h6><strong>¿Qué palabras necesito para buscarlo?</strong></h6>
+<h6><strong>¿Esta página me sirve?</strong></h6>
+<h6><strong>¿Quién ha publicado esta información?</strong></h6>
+<h6><strong>¿Encuentro algo parecido en otra fuente?</strong></h6>
+<h6><strong>¿Qué información es realmente importante?</strong></h6>
+<p><strong>¿Puedo explicarla con mis propias palabras?</strong></p>
+<p>Nuestro objetivo será <strong>investigar, comprender y después explicar</strong>, no copiar y pegar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084661633-42rb9sbnm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Una regla muy importante</strong></h3>\n<p>Ser detectives digitales no significa copiar lo primero que encontramos en Internet.</p>\n<p>Antes de utilizar una información tendremos que preguntarnos:</p>\n<h6><strong>¿Qué quiero saber?</strong></h6>\n<h6><strong>¿Qué palabras necesito para buscarlo?</strong></h6>\n<h6><strong>¿Esta página me sirve?</strong></h6>\n<h6><strong>¿Quién ha publicado esta información?</strong></h6>\n<h6><strong>¿Encuentro algo parecido en otra fuente?</strong></h6>\n<h6><strong>¿Qué información es realmente importante?</strong></h6>\n<p><strong>¿Puedo explicarla con mis propias palabras?</strong></p>\n<p>Nuestro objetivo será <strong>investigar, comprender y después explicar</strong>, no copiar y pegar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084782365-hkgr06w9v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>También respetaremos a los autores</strong></h3>
+<p>Cuando utilicemos textos o imágenes tendremos que recordar que tienen un autor.</p>
+<p>No utilizaremos cualquier imagen que encontremos en Internet.</p>
+<p>Buscaremos imágenes que podamos usar correctamente y anotaremos su procedencia.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084782365-hkgr06w9v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>También respetaremos a los autores</strong></h3>\n<p>Cuando utilicemos textos o imágenes tendremos que recordar que tienen un autor.</p>\n<p>No utilizaremos cualquier imagen que encontremos en Internet.</p>\n<p>Buscaremos imágenes que podamos usar correctamente y anotaremos su procedencia.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084825870-5wsr8lg60</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Qué herramientas utilizaremos?</strong></h3>
+<p>Durante nuestra misión podremos utilizar diferentes herramientas y recursos digitales, como:</p>
+<p><strong>Symbaloo</strong>, para acceder a las páginas y recursos seleccionados para nuestro proyecto.</p>
+<p><strong>Internet y el navegador</strong>, para investigar y comparar información.</p>
+<p><strong>Google Maps u OpenStreetMap</strong>, para localizar lugares de Torreperogil.</p>
+<p><strong>Openverse</strong>, para buscar imágenes que podamos utilizar respetando su autoría.</p>
+<p><strong>LibreOffice Writer</strong>, para escribir y organizar nuestra parte de la guía.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084825870-5wsr8lg60","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Qué herramientas utilizaremos?</strong></h3>\n<p>Durante nuestra misión podremos utilizar diferentes herramientas y recursos digitales, como:</p>\n<p><strong>Symbaloo</strong>, para acceder a las páginas y recursos seleccionados para nuestro proyecto.</p>\n<p><strong>Internet y el navegador</strong>, para investigar y comparar información.</p>\n<p><strong>Google Maps u OpenStreetMap</strong>, para localizar lugares de Torreperogil.</p>\n<p><strong>Openverse</strong>, para buscar imágenes que podamos utilizar respetando su autoría.</p>\n<p><strong>LibreOffice Writer</strong>, para escribir y organizar nuestra parte de la guía.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084901961-2fdrm6uz7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Antes de terminar</strong></h3>
+<p>Antes de incorporar nuestra parte a la guía final tendremos que revisarla.</p>
+<p>Comprobaremos:</p>
+<ul>
+<li>Si hemos respondido a las preguntas de nuestra investigación;</li>
+<li>Si la información procede de fuentes adecuadas;</li>
+<li>Si hemos seleccionado solamente lo importante;</li>
+<li>Si hemos escrito con nuestras propias palabras;</li>
+<li>Si hemos indicado de dónde proceden las imágenes y la información;</li>
+<li>Si nuestro trabajo se entiende;</li>
+<li>Si todos los miembros del grupo han participado.</li>
+</ul>
+<p>Otro equipo también nos ayudará a revisar nuestro trabajo y nos hará alguna propuesta de mejora.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084901961-2fdrm6uz7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Antes de terminar</strong></h3>\n<p>Antes de incorporar nuestra parte a la guía final tendremos que revisarla.</p>\n<p>Comprobaremos:</p>\n<ul>\n<li>Si hemos respondido a las preguntas de nuestra investigación;</li>\n<li>Si la información procede de fuentes adecuadas;</li>\n<li>Si hemos seleccionado solamente lo importante;</li>\n<li>Si hemos escrito con nuestras propias palabras;</li>\n<li>Si hemos indicado de dónde proceden las imágenes y la información;</li>\n<li>Si nuestro trabajo se entiende;</li>\n<li>Si todos los miembros del grupo han participado.</li>\n</ul>\n<p>Otro equipo también nos ayudará a revisar nuestro trabajo y nos hará alguna propuesta de mejora.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084953035-xpjknx56u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Cuándo habremos cumplido nuestra misión?</strong></h3>
+<p>Nuestra misión estará cumplida cuando consigamos crear una guía que permita a otra persona <strong>conocer mejor Torreperogil </strong>y, al mismo tiempo, podamos demostrar que hemos aprendido a:</p>
+<p><strong>Buscar, comprobar, seleccionar, crear, colaborar y utilizar la tecnología de forma segura y responsable.</strong></p>
+<h5><strong>¿Aceptáis la misión, detectives?</strong></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084953035-xpjknx56u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Cuándo habremos cumplido nuestra misión?</strong></h3>\n<p>Nuestra misión estará cumplida cuando consigamos crear una guía que permita a otra persona <strong>conocer mejor Torreperogil </strong>y, al mismo tiempo, podamos demostrar que hemos aprendido a:</p>\n<p><strong>Buscar, comprobar, seleccionar, crear, colaborar y utilizar la tecnología de forma segura y responsable.</strong></p>\n<h5><strong>¿Aceptáis la misión, detectives?</strong></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4thj-asd0gvd0m</odePageId>
+          <odeBlockId>block-mxkhj28d-oe5mul18l</odeBlockId>
+          <odeIdeviceId>idevice-1797084546784-57uioon9n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Qué podrá contener nuestra guía?</strong></h3>
+<p>Nuestra guía podrá incluir:</p>
+<ul>
+<li>Información sobre lugares y monumentos</li>
+<li>Historia y curiosidades de Torreperogil</li>
+<li>Fiestas y tradiciones</li>
+<li>Información sobre nuestro entorno</li>
+<li>Pequeños textos escritos con nuestras propias palabras</li>
+<li>Fotografías e imágenes que podamos utilizar</li>
+<li>Dibujos</li>
+<li>Mapas</li>
+<li>Curiosidades</li>
+<li>Las fuentes que hemos consultado</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797084546784-57uioon9n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Qué podrá contener nuestra guía?</strong></h3>\n<p>Nuestra guía podrá incluir:</p>\n<ul>\n<li>Información sobre lugares y monumentos</li>\n<li>Historia y curiosidades de Torreperogil</li>\n<li>Fiestas y tradiciones</li>\n<li>Información sobre nuestro entorno</li>\n<li>Pequeños textos escritos con nuestras propias palabras</li>\n<li>Fotografías e imágenes que podamos utilizar</li>\n<li>Dibujos</li>\n<li>Mapas</li>\n<li>Curiosidades</li>\n<li>Las fuentes que hemos consultado</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Ciudadanos digitales seguros</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ciudadanos digitales seguros</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ciudadanos digitales seguros</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+      <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+      <blockName>El código del buen detective digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085083726-qwuvsr6b2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Antes de comenzar nuestra investigación</strong></h3>
+<p>Internet nos puede ayudar muchísimo a aprender, investigar y descubrir cosas nuevas.</p>
+<p>Pero, igual que cuando salimos a la calle seguimos unas normas para estar seguros, <strong>cuando utilizamos Internet también debemos hacerlo de forma responsable.</strong></p>
+<p>Durante nuestra misión como detectives digitales tendremos que proteger nuestros datos, respetar a otras personas y utilizar correctamente la información que encontremos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085083726-qwuvsr6b2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Antes de comenzar nuestra investigación</strong></h3>\n<p>Internet nos puede ayudar muchísimo a aprender, investigar y descubrir cosas nuevas.</p>\n<p>Pero, igual que cuando salimos a la calle seguimos unas normas para estar seguros, <strong>cuando utilizamos Internet también debemos hacerlo de forma responsable.</strong></p>\n<p>Durante nuestra misión como detectives digitales tendremos que proteger nuestros datos, respetar a otras personas y utilizar correctamente la información que encontremos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085138329-bxc0ig4ug</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Protegemos nuestros datos personales</strong></h3>
+<p>Nuestros datos personales son información sobre nosotros que no debemos compartir con cualquier persona.</p>
+<p>Por ejemplo:</p>
+<ul>
+<li>Nuestro nombre y apellidos completos;</li>
+<li>Nuestra dirección;</li>
+<li>Nuestro número de teléfono;</li>
+<li>Nuestras contraseñas;</li>
+<li>Fotografías personales;</li>
+<li>Información sobre dónde estamos o dónde vivimos.</li>
+</ul>
+<h5><strong>Una contraseña es privada</strong></h5>
+<p>No debemos compartir nuestras contraseñas con amigos o desconocidos.</p>
+<p>Si alguna página o persona nos pide información personal y no sabemos si debemos darla, <strong>preguntaremos primero a un adulto o a la maestra.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085138329-bxc0ig4ug","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Protegemos nuestros datos personales</strong></h3>\n<p>Nuestros datos personales son información sobre nosotros que no debemos compartir con cualquier persona.</p>\n<p>Por ejemplo:</p>\n<ul>\n<li>Nuestro nombre y apellidos completos;</li>\n<li>Nuestra dirección;</li>\n<li>Nuestro número de teléfono;</li>\n<li>Nuestras contraseñas;</li>\n<li>Fotografías personales;</li>\n<li>Información sobre dónde estamos o dónde vivimos.</li>\n</ul>\n<h5><strong>Una contraseña es privada</strong></h5>\n<p>No debemos compartir nuestras contraseñas con amigos o desconocidos.</p>\n<p>Si alguna página o persona nos pide información personal y no sabemos si debemos darla, <strong>preguntaremos primero a un adulto o a la maestra.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085209331-leyziad99</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Pensamos antes de publicar</strong></h3>
+<p>Las fotografías, vídeos y comentarios que compartimos en Internet pueden permanecer allí durante mucho tiempo.</p>
+<p>Por eso, antes de publicar algo debemos pensar:</p>
+<p><strong>¿Me gustaría que otras personas vieran esto?</strong></p>
+<p>También debemos respetar la privacidad de nuestros compañeros.</p>
+<p>No publicaremos fotografías o información sobre otra persona sin su permiso.</p>
+<p>Cuidar nuestra<strong> identidad digital</strong> significa pensar en la imagen que dejamos de nosotros cuando utilizamos Internet.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085209331-leyziad99","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Pensamos antes de publicar</strong></h3>\n<p>Las fotografías, vídeos y comentarios que compartimos en Internet pueden permanecer allí durante mucho tiempo.</p>\n<p>Por eso, antes de publicar algo debemos pensar:</p>\n<p><strong>¿Me gustaría que otras personas vieran esto?</strong></p>\n<p>También debemos respetar la privacidad de nuestros compañeros.</p>\n<p>No publicaremos fotografías o información sobre otra persona sin su permiso.</p>\n<p>Cuidar nuestra<strong> identidad digital</strong> significa pensar en la imagen que dejamos de nosotros cuando utilizamos Internet.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085260928-hr31bvgi3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Respetamos a los demás</strong></h3>
+<p>En Internet debemos tratar a las personas con el mismo respeto que cuando hablamos con ellas cara a cara.</p>
+<p>Por eso:</p>
+<ul>
+<li>No insultamos;</li>
+<li>No nos burlamos de otras personas;</li>
+<li>No compartimos fotografías para hacer daño;</li>
+<li>No escribimos mensajes que puedan molestar;</li>
+<li>Respetamos las opiniones de los demás.</li>
+</ul>
+<p>Si recibimos un mensaje que nos hace sentir incómodos, preocupados o asustados, <strong>no debemos contestar ni ocultarlo</strong>.</p>
+<p>Se lo contaremos a un adulto de confianza.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085260928-hr31bvgi3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Respetamos a los demás</strong></h3>\n<p>En Internet debemos tratar a las personas con el mismo respeto que cuando hablamos con ellas cara a cara.</p>\n<p>Por eso:</p>\n<ul>\n<li>No insultamos;</li>\n<li>No nos burlamos de otras personas;</li>\n<li>No compartimos fotografías para hacer daño;</li>\n<li>No escribimos mensajes que puedan molestar;</li>\n<li>Respetamos las opiniones de los demás.</li>\n</ul>\n<p>Si recibimos un mensaje que nos hace sentir incómodos, preocupados o asustados, <strong>no debemos contestar ni ocultarlo</strong>.</p>\n<p>Se lo contaremos a un adulto de confianza.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085333613-nc0zifm1m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Respetamos el trabajo de otras personas</strong></h3>
+<p>Los textos, fotografías, dibujos, vídeos y canciones que encontramos en Internet <strong>tienen un autor o autora.</strong></p>
+<p>Que una imagen aparezca en Internet no significa que podamos utilizarla como queramos.</p>
+<p>Durante nuestro proyecto:</p>
+<ul>
+<li>Buscaremos información en páginas adecuadas;</li>
+<li>Escribiremos los textos con nuestras propias palabras;</li>
+<li>Utilizaremos imágenes que podamos usar correctamente;</li>
+<li>Indicaremos de dónde procede la información;</li>
+<li>Respetaremos la autoría de los contenidos.</li>
+</ul>
+<p>Para buscar imágenes podremos utilizar <strong>Openverse</strong>, donde encontraremos contenidos con licencias que permiten diferentes formas de reutilización.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085333613-nc0zifm1m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Respetamos el trabajo de otras personas</strong></h3>\n<p>Los textos, fotografías, dibujos, vídeos y canciones que encontramos en Internet <strong>tienen un autor o autora.</strong></p>\n<p>Que una imagen aparezca en Internet no significa que podamos utilizarla como queramos.</p>\n<p>Durante nuestro proyecto:</p>\n<ul>\n<li>Buscaremos información en páginas adecuadas;</li>\n<li>Escribiremos los textos con nuestras propias palabras;</li>\n<li>Utilizaremos imágenes que podamos usar correctamente;</li>\n<li>Indicaremos de dónde procede la información;</li>\n<li>Respetaremos la autoría de los contenidos.</li>\n</ul>\n<p>Para buscar imágenes podremos utilizar <strong>Openverse</strong>, donde encontraremos contenidos con licencias que permiten diferentes formas de reutilización.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085403882-1acqg0d5y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>También comprobamos la información</strong></h3>
+<p>No todo lo que encontramos en Internet tiene por qué ser verdadero.</p>
+<p>Antes de utilizar una información nos preguntaremos:</p>
+<p><strong>¿Quién ha publicado esta información?</strong></p>
+<p><strong>¿Es una página que podemos considerar fiable?</strong></p>
+<p><strong>¿Encuentro la misma información en otra fuente?</strong></p>
+<p><strong>¿Es realmente útil para nuestra investigación?</strong></p>
+<p>Un buen detective digital <strong>no copia la primera respuesta que encuentra: investiga y comprueba.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085403882-1acqg0d5y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>También comprobamos la información</strong></h3>\n<p>No todo lo que encontramos en Internet tiene por qué ser verdadero.</p>\n<p>Antes de utilizar una información nos preguntaremos:</p>\n<p><strong>¿Quién ha publicado esta información?</strong></p>\n<p><strong>¿Es una página que podemos considerar fiable?</strong></p>\n<p><strong>¿Encuentro la misma información en otra fuente?</strong></p>\n<p><strong>¿Es realmente útil para nuestra investigación?</strong></p>\n<p>Un buen detective digital <strong>no copia la primera respuesta que encuentra: investiga y comprueba.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085458644-9vqbka2dl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Si tenemos un problema, pedimos ayuda</strong></h3>
+<p>Si vemos algo extraño, recibimos un mensaje que nos preocupa o una página nos pide información que no sabemos si debemos compartir:</p>
+<h5><strong>PARAMOS</strong> ✋</h5>
+<h5><strong>NO DAMOS NUESTROS DATOS 🔐</strong></h5>
+<h5><strong>Y PEDIMOS AYUDA A UN ADULTO</strong> 👩‍🏫</h5>
+<p>También intentaremos solucionar los pequeños problemas técnicos siguiendo nuestra rutina:</p>
+<ol>
+<li>Miramos qué está ocurriendo.</li>
+<li>Intentamos una solución sencilla.</li>
+<li>Probamos otra posibilidad.</li>
+<li>Preguntamos a un compañero de nuestro grupo.</li>
+<li>Si no conseguimos solucionarlo, pedimos ayuda a la maestra y explicamos qué hemos intentado.</li>
+</ol>
+<h5><strong>Ser un buen ciudadano digital significa utilizar la tecnología para aprender, crear y comunicarnos de forma segura, respetuosa y responsable.</strong></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085458644-9vqbka2dl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Si tenemos un problema, pedimos ayuda</strong></h3>\n<p>Si vemos algo extraño, recibimos un mensaje que nos preocupa o una página nos pide información que no sabemos si debemos compartir:</p>\n<h5><strong>PARAMOS</strong> ✋</h5>\n<h5><strong>NO DAMOS NUESTROS DATOS 🔐</strong></h5>\n<h5><strong>Y PEDIMOS AYUDA A UN ADULTO</strong> 👩‍🏫</h5>\n<p>También intentaremos solucionar los pequeños problemas técnicos siguiendo nuestra rutina:</p>\n<ol>\n<li>Miramos qué está ocurriendo.</li>\n<li>Intentamos una solución sencilla.</li>\n<li>Probamos otra posibilidad.</li>\n<li>Preguntamos a un compañero de nuestro grupo.</li>\n<li>Si no conseguimos solucionarlo, pedimos ayuda a la maestra y explicamos qué hemos intentado.</li>\n</ol>\n<h5><strong>Ser un buen ciudadano digital significa utilizar la tecnología para aprender, crear y comunicarnos de forma segura, respetuosa y responsable.</strong></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg4ztr-6xpq0a4lr</odePageId>
+          <odeBlockId>block-mxki253m-1us3jgsiv</odeBlockId>
+          <odeIdeviceId>idevice-1797085860648-uk0hn2700</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Las normas digitales de Lectópolis</strong></h3>
+<p style="text-align: center;"><strong><img src="{{context_path}}/content/resources/mceclip0.png" alt="Infografía de Lectópolis sobre seguridad digital, privacidad, identidad digital y uso responsable de Internet." title="Elaboración propia: Maestra Raquel Carmona. Licencia CC BY-SA 4.0." width="369" height="404" style="display: block; margin-left: auto; margin-right: auto;" /></strong>Elaboración propia: Maestra Raquel Carmona. Licencia CC BY-SA 4.0.<br /></p>
+<p style="text-align: left;"><a href="{{context_path}}/content/resources/mceclip0.png" title="mceclip0.png" target="_blank" rel="noopener">Enlace para consultar la imagen</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797085860648-uk0hn2700","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Las normas digitales de Lectópolis</strong></h3>\n<p style=\"text-align: center;\"><strong><img src=\"{{context_path}}/content/resources/mceclip0.png\" alt=\"Infografía de Lectópolis sobre seguridad digital, privacidad, identidad digital y uso responsable de Internet.\" title=\"Elaboración propia: Maestra Raquel Carmona. Licencia CC BY-SA 4.0.\" width=\"369\" height=\"404\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></strong>Elaboración propia: Maestra Raquel Carmona. Licencia CC BY-SA 4.0.<br /></p>\n<p style=\"text-align: left;\"><a href=\"{{context_path}}/content/resources/mceclip0.png\" title=\"mceclip0.png\" target=\"_blank\" rel=\"noopener\">Enlace para consultar la imagen</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg57oq-h06rg6q1t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para investigar</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para investigar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para investigar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg57oq-h06rg6q1t</odePageId>
+      <odeBlockId>block-mxkivwwn-rotmg5cfb</odeBlockId>
+      <blockName>La caja de herramientas del detective</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg57oq-h06rg6q1t</odePageId>
+          <odeBlockId>block-mxkivwwn-rotmg5cfb</odeBlockId>
+          <odeIdeviceId>idevice-1797086472789-shfdyezov</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Nuestros recursos para investigar</strong></h3>
+<p>Un buen detective necesita buenas herramientas.</p>
+<p>Para realizar nuestra investigación no tendremos que buscar sin rumbo por todo Internet.</p>
+<p>La maestra ha seleccionado algunos recursos que nos ayudarán a encontrar información sobre Torreperogil, localizar lugares, buscar imágenes que podamos utilizar y crear nuestra guía digital.</p>
+<p>Nuestro punto de partida será <strong>Symbaloo: Detectives digitales por Torreperogil.</strong></p>
+<p>En él encontraremos organizados los recursos que necesitaremos durante nuestra misión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797086472789-shfdyezov","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Nuestros recursos para investigar</strong></h3>\n<p>Un buen detective necesita buenas herramientas.</p>\n<p>Para realizar nuestra investigación no tendremos que buscar sin rumbo por todo Internet.</p>\n<p>La maestra ha seleccionado algunos recursos que nos ayudarán a encontrar información sobre Torreperogil, localizar lugares, buscar imágenes que podamos utilizar y crear nuestra guía digital.</p>\n<p>Nuestro punto de partida será <strong>Symbaloo: Detectives digitales por Torreperogil.</strong></p>\n<p>En él encontraremos organizados los recursos que necesitaremos durante nuestra misión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg57oq-h06rg6q1t</odePageId>
+          <odeBlockId>block-mxkivwwn-rotmg5cfb</odeBlockId>
+          <odeIdeviceId>idevice-1797086477430-0n2fa340n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Detectives digitales por Torreperogil</strong></h3>
+<p>En nuestro Symbaloo tenemos reunidas las páginas y herramientas que utilizaremos durante la investigación.</p>
+<p>Encontraremos recursos para:</p>
+<ul>
+<li>Investigar sobre Torreperogil</li>
+<li>Conocer nuestro patrimonio</li>
+<li>localizar lugares en el mapa</li>
+<li>Buscar información en fuentes seleccionadas</li>
+<li>Aprender a utilizar LibreOffice Writer</li>
+<li>Buscar imágenes que podamos utilizar</li>
+<li>Recordar cómo navegar de forma segura.</li>
+</ul>
+<p>Abre nuestro <strong>Symbaloo</strong>:</p>
+<h5><a href="https://www.symbaloo.com/shared/AAAAAie7qkgAA41_IBk4ig=="><strong title="" onclick="window.open('https://www.symbaloo.com/shared/AAAAAie7qkgAA41_IBk4ig==','Detectives digitales por Torreperogil','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;">Detectives digitales por Torreperogil</strong></a></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797086477430-0n2fa340n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Detectives digitales por Torreperogil</strong></h3>\n<p>En nuestro Symbaloo tenemos reunidas las páginas y herramientas que utilizaremos durante la investigación.</p>\n<p>Encontraremos recursos para:</p>\n<ul>\n<li>Investigar sobre Torreperogil</li>\n<li>Conocer nuestro patrimonio</li>\n<li>localizar lugares en el mapa</li>\n<li>Buscar información en fuentes seleccionadas</li>\n<li>Aprender a utilizar LibreOffice Writer</li>\n<li>Buscar imágenes que podamos utilizar</li>\n<li>Recordar cómo navegar de forma segura.</li>\n</ul>\n<p>Abre nuestro <strong>Symbaloo</strong>:</p>\n<h5><a href=\"https://www.symbaloo.com/shared/AAAAAie7qkgAA41_IBk4ig==\"><strong title=\"\" onclick=\"window.open('https://www.symbaloo.com/shared/AAAAAie7qkgAA41_IBk4ig==','Detectives digitales por Torreperogil','width=600,height=400,left='+(screen.availWidth/2-300)+',top='+(screen.availHeight/2-200)+'');return false;\">Detectives digitales por Torreperogil</strong></a></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg57oq-h06rg6q1t</odePageId>
+          <odeBlockId>block-mxkivwwn-rotmg5cfb</odeBlockId>
+          <odeIdeviceId>idevice-1797086480469-bwluc5tzb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Cómo utilizaremos estos recursos?</strong></h3>
+<p>Tener buenas páginas no significa copiar todo lo que encontremos.</p>
+<p>Cuando investiguemos seguiremos siempre estos pasos:</p>
+<h5><strong>1. ¿Qué quiero saber?</strong></h5>
+<p>Antes de entrar en una página tendremos claro qué estamos buscando.</p>
+<h5><strong>2. Busco la información</strong></h5>
+<p>Utilizo los recursos que tenemos seleccionados en nuestro Symbaloo.</p>
+<h5><strong>3. Compruebo</strong></h5>
+<p>Me pregunto quién publica la información y comparo lo que encuentro con otras fuentes.</p>
+<h5><strong>4. Selecciono</strong></h5>
+<p>Elijo solamente la información que realmente necesito para mi investigación.</p>
+<h5><strong>5. Lo explico con mis palabras</strong></h5>
+<p>Leo, comprendo y después escribo lo aprendido sin copiar y pegar.</p>
+<h5><strong>6. Anoto mis fuentes</strong></h5>
+<p>Recordamos de dónde hemos obtenido la información y las imágenes que utilizamos.</p>
+<h5><strong>Recuerda</strong></h5>
+<p><strong>Internet nos ayuda a investigar, pero nosotros somos los que tenemos que pensar.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797086480469-bwluc5tzb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Cómo utilizaremos estos recursos?</strong></h3>\n<p>Tener buenas páginas no significa copiar todo lo que encontremos.</p>\n<p>Cuando investiguemos seguiremos siempre estos pasos:</p>\n<h5><strong>1. ¿Qué quiero saber?</strong></h5>\n<p>Antes de entrar en una página tendremos claro qué estamos buscando.</p>\n<h5><strong>2. Busco la información</strong></h5>\n<p>Utilizo los recursos que tenemos seleccionados en nuestro Symbaloo.</p>\n<h5><strong>3. Compruebo</strong></h5>\n<p>Me pregunto quién publica la información y comparo lo que encuentro con otras fuentes.</p>\n<h5><strong>4. Selecciono</strong></h5>\n<p>Elijo solamente la información que realmente necesito para mi investigación.</p>\n<h5><strong>5. Lo explico con mis palabras</strong></h5>\n<p>Leo, comprendo y después escribo lo aprendido sin copiar y pegar.</p>\n<h5><strong>6. Anoto mis fuentes</strong></h5>\n<p>Recordamos de dónde hemos obtenido la información y las imágenes que utilizamos.</p>\n<h5><strong>Recuerda</strong></h5>\n<p><strong>Internet nos ayuda a investigar, pero nosotros somos los que tenemos que pensar.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg57oq-h06rg6q1t</odePageId>
+          <odeBlockId>block-mxkivwwn-rotmg5cfb</odeBlockId>
+          <odeIdeviceId>idevice-1797086482838-9m2gkbivr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Recursos para el profesorado</strong></h3>
+<p>Además de los recursos destinados al alumnado, este proyecto cuenta con una segunda curación de contenidos dirigida al profesorado.</p>
+<h5><strong>Mi caja de herramientas para 4.ºA</strong></h5>
+<p>En este Padlet he organizado herramientas, aplicaciones y materiales que utilizo en mi trabajo diario como maestra.</p>
+<p>Incluye recursos relacionados con:</p>
+<ul>
+<li>Gestión y comunicación</li>
+<li>Creación de materiales</li>
+<li>Organización</li>
+<li>Evaluación y repaso</li>
+<li>Recursos digitales para el alumnado</li>
+<li>Materiales que reutilizo en clase, como Lectópolis, cromos, pasaporte, diplomas, cariñogramas, fichas, retos y misiones.</li>
+</ul>
+<h5><strong>Acceder a <a href="https://padlet.com/rcartor014/mi-caja-de-herramientas-para-4-a-s025x4gzizyncbzgw2de" target="_blank" title="" rel="noopener">Mi caja de herramientas para 4.ºA</a></strong></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797086482838-9m2gkbivr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Recursos para el profesorado</strong></h3>\n<p>Además de los recursos destinados al alumnado, este proyecto cuenta con una segunda curación de contenidos dirigida al profesorado.</p>\n<h5><strong>Mi caja de herramientas para 4.ºA</strong></h5>\n<p>En este Padlet he organizado herramientas, aplicaciones y materiales que utilizo en mi trabajo diario como maestra.</p>\n<p>Incluye recursos relacionados con:</p>\n<ul>\n<li>Gestión y comunicación</li>\n<li>Creación de materiales</li>\n<li>Organización</li>\n<li>Evaluación y repaso</li>\n<li>Recursos digitales para el alumnado</li>\n<li>Materiales que reutilizo en clase, como Lectópolis, cromos, pasaporte, diplomas, cariñogramas, fichas, retos y misiones.</li>\n</ul>\n<h5><strong>Acceder a <a href=\"https://padlet.com/rcartor014/mi-caja-de-herramientas-para-4-a-s025x4gzizyncbzgw2de\" target=\"_blank\" title=\"\" rel=\"noopener\">Mi caja de herramientas para 4.ºA</a></strong></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro recorrido</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro recorrido</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro recorrido</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+      <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+      <blockName>El mapa de nuestras ocho misiones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102061477-p58x9n2f5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Nuestro recorrido: ocho misiones por Torreperogil</strong></h3>
+<p>¡Atención, detectives de 4.ºA!</p>
+<p>Tenemos por delante dos semanas llenas de investigaciones, descubrimientos y trabajo en equipo.</p>
+<p>Para conseguir nuestra guía digital tendremos que superar ocho misiones. Cada una nos ayudará a estar un poquito más cerca de nuestro objetivo.</p>
+<p>Todos tendremos la oportunidad de investigar, leer, escribir, utilizar los ordenadores y explicar nuestros descubrimientos.</p>
+<p>¡Consultad nuestro mapa de misiones para saber qué tendremos que hacer en cada sesión!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102061477-p58x9n2f5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Nuestro recorrido: ocho misiones por Torreperogil</strong></h3>\n<p>¡Atención, detectives de 4.ºA!</p>\n<p>Tenemos por delante dos semanas llenas de investigaciones, descubrimientos y trabajo en equipo.</p>\n<p>Para conseguir nuestra guía digital tendremos que superar ocho misiones. Cada una nos ayudará a estar un poquito más cerca de nuestro objetivo.</p>\n<p>Todos tendremos la oportunidad de investigar, leer, escribir, utilizar los ordenadores y explicar nuestros descubrimientos.</p>\n<p>¡Consultad nuestro mapa de misiones para saber qué tendremos que hacer en cada sesión!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102183457-otp2nf19j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p> <img src="{{context_path}}/content/resources/mceclip0_1.png" title="Nuestro mapa de misiones" alt="Línea temporal del proyecto Detectives digitales por Torreperogil, organizada en ocho sesiones durante dos semanas." /></p>
+<p>Línea temporal del proyecto "Detectives digitales por Torreperogil".</p>
+<p>Elaboración propia: Maestra Raquel Carmona de la Torre.</p>
+<p>Licencia: Creative Commons CC BY-SA 4.0.</p>
+<h5><a href="{{context_path}}/content/resources/linea_temporal_detectives_torreperogil-1.pdf" title="Comenzamos nuestro proyecto.pdf" target="_blank" rel="noopener">Consultar y descargar la línea temporal del proyecto (PDF).</a></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102183457-otp2nf19j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p> <img src=\"{{context_path}}/content/resources/mceclip0_1.png\" title=\"Nuestro mapa de misiones\" alt=\"Línea temporal del proyecto Detectives digitales por Torreperogil, organizada en ocho sesiones durante dos semanas.\" /></p>\n<p>Línea temporal del proyecto \"Detectives digitales por Torreperogil\".</p>\n<p>Elaboración propia: Maestra Raquel Carmona de la Torre.</p>\n<p>Licencia: Creative Commons CC BY-SA 4.0.</p>\n<h5><a href=\"{{context_path}}/content/resources/linea_temporal_detectives_torreperogil-1.pdf\" title=\"Comenzamos nuestro proyecto.pdf\" target=\"_blank\" rel=\"noopener\">Consultar y descargar la línea temporal del proyecto (PDF).</a></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102205778-rebb5ipv1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2><em>Las ocho misiones de los detectives</em></h2>
+<h3><strong>💡 Misión 1. Arrancamos la misión</strong></h3>
+<p>Descubrimos qué sabemos de Torreperogil, formamos los equipos, elegimos los temas y recordamos las normas de seguridad digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102205778-rebb5ipv1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2><em>Las ocho misiones de los detectives</em></h2>\n<h3><strong>💡 Misión 1. Arrancamos la misión</strong></h3>\n<p>Descubrimos qué sabemos de Torreperogil, formamos los equipos, elegimos los temas y recordamos las normas de seguridad digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102264036-xpa9xii6l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Misión 2. Investigamos I</strong></h3>
+<p>Preparamos nuestras preguntas y comenzamos a buscar información utilizando Symbaloo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102264036-xpa9xii6l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Misión 2. Investigamos I</strong></h3>\n<p>Preparamos nuestras preguntas y comenzamos a buscar información utilizando Symbaloo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102280812-k8fgb77c6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong> Misión 3. Investigamos II</strong></h3>
+<p>Comparamos diferentes fuentes, seleccionamos la información importante y tomamos notas sin copiar y pegar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102280812-k8fgb77c6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong> Misión 3. Investigamos II</strong></h3>\n<p>Comparamos diferentes fuentes, seleccionamos la información importante y tomamos notas sin copiar y pegar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102299333-h6c6rbtze</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Misión 4. Situamos el patrimonio</strong></h3>
+<p>Localizamos los lugares investigados en mapas digitales y descubrimos por qué son importantes para nuestro pueblo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102299333-h6c6rbtze","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Misión 4. Situamos el patrimonio</strong></h3>\n<p>Localizamos los lugares investigados en mapas digitales y descubrimos por qué son importantes para nuestro pueblo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102344444-icjk6jxtd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Misión 5. Imágenes con permiso</strong></h3>
+<p>Buscamos imágenes en Openverse, comprobamos si podemos utilizarlas y anotamos su autoría.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102344444-icjk6jxtd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Misión 5. Imágenes con permiso</strong></h3>\n<p>Buscamos imágenes en Openverse, comprobamos si podemos utilizarlas y anotamos su autoría.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102360840-q0vmadxl1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4><strong>Misión 6. Creamos la guía</strong></h4>
+<p>Utilizamos LibreOffice Writer para elaborar nuestra parte de la guía digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102360840-q0vmadxl1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4><strong>Misión 6. Creamos la guía</strong></h4>\n<p>Utilizamos LibreOffice Writer para elaborar nuestra parte de la guía digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102371583-l9qk1dncm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Misión 7. Revisamos y mejoramos</strong></h3>
+<p>Intercambiamos nuestro trabajo con otro equipo y utilizamos una lista de cotejo para comprobar qué podemos mejorar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102371583-l9qk1dncm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Misión 7. Revisamos y mejoramos</strong></h3>\n<p>Intercambiamos nuestro trabajo con otro equipo y utilizamos una lista de cotejo para comprobar qué podemos mejorar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102391610-9fmwla3m5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Misión 8. Compartimos el resultado</strong></h3>
+<p>Presentamos nuestra guía digital y reflexionamos sobre todo lo que hemos aprendido.</p>
+<h5><strong>¡Misión cumplida, detectives de Lectópolis!</strong></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102391610-9fmwla3m5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Misión 8. Compartimos el resultado</strong></h3>\n<p>Presentamos nuestra guía digital y reflexionamos sobre todo lo que hemos aprendido.</p>\n<h5><strong>¡Misión cumplida, detectives de Lectópolis!</strong></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg5ek2-utvevap85</odePageId>
+          <odeBlockId>block-mxks617q-alv9f0w73</odeBlockId>
+          <odeIdeviceId>idevice-1797102439274-jq0ugne16</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Los buenos detectives siempre tienen un plan B</strong></h3>
+<p>A veces los ordenadores o Internet pueden fallar, pero eso no significa que tengamos que abandonar nuestra misión.</p>
+<p>Si tenemos algún problema, podremos continuar trabajando con materiales descargados, tomar notas en nuestro cuaderno, organizar nuestras ideas o compartir un dispositivo.</p>
+<p>Además, iremos cambiando nuestros roles dentro del equipo:</p>
+<ul>
+<li>Buscador o buscadora.</li>
+<li>Lector o lectora.</li>
+<li>Redactor o redactora.</li>
+<li>Portavoz.</li>
+</ul>
+<p>Todos tendremos la oportunidad de participar y utilizar la tecnología.</p>
+<p><strong>Lo importante no es terminar los primeros, sino aprender juntos y ayudarnos unos a otros.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102439274-jq0ugne16","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Los buenos detectives siempre tienen un plan B</strong></h3>\n<p>A veces los ordenadores o Internet pueden fallar, pero eso no significa que tengamos que abandonar nuestra misión.</p>\n<p>Si tenemos algún problema, podremos continuar trabajando con materiales descargados, tomar notas en nuestro cuaderno, organizar nuestras ideas o compartir un dispositivo.</p>\n<p>Además, iremos cambiando nuestros roles dentro del equipo:</p>\n<ul>\n<li>Buscador o buscadora.</li>\n<li>Lector o lectora.</li>\n<li>Redactor o redactora.</li>\n<li>Portavoz.</li>\n</ul>\n<p>Todos tendremos la oportunidad de participar y utilizar la tecnología.</p>\n<p><strong>Lo importante no es terminar los primeros, sino aprender juntos y ayudarnos unos a otros.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo sabremos si lo estamos haciendo bien?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo sabremos si lo estamos haciendo bien?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo sabremos si lo estamos haciendo bien?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+      <odeBlockId>block-mxksklv1-37c73rv7m</odeBlockId>
+      <blockName>El cuaderno de evaluación del detective</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+          <odeBlockId>block-mxksklv1-37c73rv7m</odeBlockId>
+          <odeIdeviceId>idevice-1797102741420-8vwh9jjae</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Cómo sabremos si lo estamos haciendo bien?</strong></h3>
+<p>Un buen detective no solamente se preocupa por terminar su misión, sino también por aprender durante el camino.</p>
+<p>Durante nuestro proyecto tendremos diferentes maneras de comprobar si estamos haciendo bien nuestro trabajo.</p>
+<p>La maestra observará cómo trabajamos, nuestros compañeros nos ayudarán a mejorar y nosotros mismos reflexionaremos sobre lo que hemos aprendido.</p>
+<p>No pasa nada si nos equivocamos. Los errores también nos ayudan a aprender.</p>
+<p><strong>Lo importante será nuestro esfuerzo, nuestra participación y todo lo que consigamos aprender durante la misión.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102741420-8vwh9jjae","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Cómo sabremos si lo estamos haciendo bien?</strong></h3>\n<p>Un buen detective no solamente se preocupa por terminar su misión, sino también por aprender durante el camino.</p>\n<p>Durante nuestro proyecto tendremos diferentes maneras de comprobar si estamos haciendo bien nuestro trabajo.</p>\n<p>La maestra observará cómo trabajamos, nuestros compañeros nos ayudarán a mejorar y nosotros mismos reflexionaremos sobre lo que hemos aprendido.</p>\n<p>No pasa nada si nos equivocamos. Los errores también nos ayudan a aprender.</p>\n<p><strong>Lo importante será nuestro esfuerzo, nuestra participación y todo lo que consigamos aprender durante la misión.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+          <odeBlockId>block-mxksklv1-37c73rv7m</odeBlockId>
+          <odeIdeviceId>idevice-1797102781238-fq35iqfwu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>¿Qué tendrá en cuenta la maestra?</strong></h3>
+<p>Durante nuestra misión, la maestra observará los siguientes aspectos:</p>
+<p><strong>Buscamos y comprobamos información</strong></p>
+<p>Utilizamos fuentes fiables, comparamos la información y seleccionamos lo más importante.</p>
+<p><strong>Utilizamos la tecnología de forma responsable</strong></p>
+<p>Protegemos nuestros datos personales, respetamos las normas de seguridad digital y reconocemos el trabajo de otros autores.</p>
+<p><strong>Conocemos nuestro pueblo</strong></p>
+<p>Aprendemos cosas nuevas sobre Torreperogil y comprendemos la importancia de cuidar nuestro patrimonio.</p>
+<p><strong>Elaboramos nuestra guía digital</strong></p>
+<p>Escribimos con nuestras propias palabras, organizamos la información y utilizamos imágenes adecuadas.</p>
+<p><strong>Trabajamos en equipo</strong></p>
+<p>Participamos, respetamos nuestros roles, ayudamos a nuestros compañeros y dejamos que todos intervengan.</p>
+<p><strong>Presentamos nuestros descubrimientos</strong></p>
+<p>Explicamos con claridad lo que hemos investigado, las fuentes utilizadas y los pasos que hemos seguido.</p>
+<p><strong>Nuestros niveles de aprendizaje</strong></p>
+<p>4. Muy bien.</p>
+<p>3. Bien.</p>
+<p>2. En proceso.</p>
+<p>1. Necesita ayuda.</p>
+<p>Cada uno tiene su propio ritmo de aprendizaje. Lo importante es intentar mejorar cada día.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102781238-fq35iqfwu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>¿Qué tendrá en cuenta la maestra?</strong></h3>\n<p>Durante nuestra misión, la maestra observará los siguientes aspectos:</p>\n<p><strong>Buscamos y comprobamos información</strong></p>\n<p>Utilizamos fuentes fiables, comparamos la información y seleccionamos lo más importante.</p>\n<p><strong>Utilizamos la tecnología de forma responsable</strong></p>\n<p>Protegemos nuestros datos personales, respetamos las normas de seguridad digital y reconocemos el trabajo de otros autores.</p>\n<p><strong>Conocemos nuestro pueblo</strong></p>\n<p>Aprendemos cosas nuevas sobre Torreperogil y comprendemos la importancia de cuidar nuestro patrimonio.</p>\n<p><strong>Elaboramos nuestra guía digital</strong></p>\n<p>Escribimos con nuestras propias palabras, organizamos la información y utilizamos imágenes adecuadas.</p>\n<p><strong>Trabajamos en equipo</strong></p>\n<p>Participamos, respetamos nuestros roles, ayudamos a nuestros compañeros y dejamos que todos intervengan.</p>\n<p><strong>Presentamos nuestros descubrimientos</strong></p>\n<p>Explicamos con claridad lo que hemos investigado, las fuentes utilizadas y los pasos que hemos seguido.</p>\n<p><strong>Nuestros niveles de aprendizaje</strong></p>\n<p>4. Muy bien.</p>\n<p>3. Bien.</p>\n<p>2. En proceso.</p>\n<p>1. Necesita ayuda.</p>\n<p>Cada uno tiene su propio ritmo de aprendizaje. Lo importante es intentar mejorar cada día.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+          <odeBlockId>block-mxksklv1-37c73rv7m</odeBlockId>
+          <odeIdeviceId>idevice-1797102990252-f3dx9vrl2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Nos ayudamos a mejorar</strong></h3>
+<p>Durante la misión 7 intercambiaremos nuestro trabajo con otro equipo.</p>
+<p>Nos convertiremos en revisores de la guía digital y ayudaremos a nuestros compañeros a descubrir qué han hecho bien y qué podrían mejorar.</p>
+<h5><strong>Nuestra lista de cotejo</strong></h5>
+<p><strong>¿Qué vamos a comprobar?</strong></p>
+<p><br /></p>
+<p><br /></p>
+<p>El título permite saber de qué trata el apartado.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>La información es importante para conocer Torreperogil.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>El texto se entiende y está escrito con palabras propias.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>Se indica de dónde procede la información.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>Las imágenes son adecuadas y se indica su procedencia o autoría.</p>
+<p>☐<strong> Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>El texto y las imágenes están bien organizados.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>Hemos aprendido algo nuevo al leerlo.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p>El trabajo está preparado para incorporarlo a la guía final.</p>
+<p>☐ <strong>Sí</strong></p>
+<p>☐ <strong>Todavía no</strong></p>
+<p><strong>Algo que nos ha gustado especialmente:</strong></p>
+<p><strong>Una mejora que proponemos:</strong></p>
+<p>Recordad que no estamos poniendo una nota a nuestros compañeros. Estamos ayudándoles a mejorar.</p>
+<p><strong>Un buen detective sabe valorar el trabajo de los demás y hacer sugerencias con cariño y respeto.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797102990252-f3dx9vrl2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Nos ayudamos a mejorar</strong></h3>\n<p>Durante la misión 7 intercambiaremos nuestro trabajo con otro equipo.</p>\n<p>Nos convertiremos en revisores de la guía digital y ayudaremos a nuestros compañeros a descubrir qué han hecho bien y qué podrían mejorar.</p>\n<h5><strong>Nuestra lista de cotejo</strong></h5>\n<p><strong>¿Qué vamos a comprobar?</strong></p>\n<p><br /></p>\n<p><br /></p>\n<p>El título permite saber de qué trata el apartado.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>La información es importante para conocer Torreperogil.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>El texto se entiende y está escrito con palabras propias.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>Se indica de dónde procede la información.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>Las imágenes son adecuadas y se indica su procedencia o autoría.</p>\n<p>☐<strong> Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>El texto y las imágenes están bien organizados.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>Hemos aprendido algo nuevo al leerlo.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p>El trabajo está preparado para incorporarlo a la guía final.</p>\n<p>☐ <strong>Sí</strong></p>\n<p>☐ <strong>Todavía no</strong></p>\n<p><strong>Algo que nos ha gustado especialmente:</strong></p>\n<p><strong>Una mejora que proponemos:</strong></p>\n<p>Recordad que no estamos poniendo una nota a nuestros compañeros. Estamos ayudándoles a mejorar.</p>\n<p><strong>Un buen detective sabe valorar el trabajo de los demás y hacer sugerencias con cariño y respeto.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+          <odeBlockId>block-mxksklv1-37c73rv7m</odeBlockId>
+          <odeIdeviceId>idevice-1797103244941-7gf7ktals</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Me convierto en mi propio detective</strong></h3>
+<p>¡Hemos llegado al final de nuestra misión!</p>
+<p>Ahora toca pensar en todo lo que hemos aprendido.</p>
+<p>No tenemos que compararnos con nuestros compañeros. Debemos pensar en cómo trabajábamos antes de comenzar el proyecto y en lo que somos capaces de hacer ahora.</p>
+<h5><strong>¿Cómo me siento con lo que he aprendido?</strong></h5>
+<p>1. Necesito bastante ayuda.</p>
+<p>2. A veces necesito ayuda.</p>
+<p>3. Casi siempre puedo hacerlo.</p>
+<p>4. Puedo hacerlo de forma autónoma.</p>
+<p>Soy capaz de...</p>
+<p>1</p>
+<p>2</p>
+<p>3</p>
+<p>4</p>
+<p>Pensar qué quiero saber y elegir palabras clave para buscar.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Comprobar si una página es adecuada y fiable.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Comparar información de diferentes fuentes.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Explicar la información con mis propias palabras.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Utilizar imágenes respetando su procedencia y autoría.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Utilizar Internet y los dispositivos de forma segura y responsable.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Trabajar en equipo, respetar mi rol y dejar participar a los demás.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Intentar solucionar pequeños problemas técnicos antes de pedir ayuda.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Explicar a la clase lo que hemos investigado.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>Contar algo nuevo que he aprendido sobre Torreperogil.</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<p>☐</p>
+<h5><strong>Lo que mejor he aprendido en este proyecto es...</strong></h5>
+<h5><strong>Lo que todavía necesito practicar es...</strong></h5>
+<h5><strong>Una cosa que cambiaría o mejoraría del proyecto es...</strong></h5>
+<p>Realizaremos nuestra autoevaluación en Moodle Centros siguiendo las indicaciones de la maestra.</p>
+<p><strong>¡Enhorabuena, detectives! Cada nuevo aprendizaje es un pequeño tesoro que nos llevamos de esta aventura.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797103244941-7gf7ktals","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Me convierto en mi propio detective</strong></h3>\n<p>¡Hemos llegado al final de nuestra misión!</p>\n<p>Ahora toca pensar en todo lo que hemos aprendido.</p>\n<p>No tenemos que compararnos con nuestros compañeros. Debemos pensar en cómo trabajábamos antes de comenzar el proyecto y en lo que somos capaces de hacer ahora.</p>\n<h5><strong>¿Cómo me siento con lo que he aprendido?</strong></h5>\n<p>1. Necesito bastante ayuda.</p>\n<p>2. A veces necesito ayuda.</p>\n<p>3. Casi siempre puedo hacerlo.</p>\n<p>4. Puedo hacerlo de forma autónoma.</p>\n<p>Soy capaz de...</p>\n<p>1</p>\n<p>2</p>\n<p>3</p>\n<p>4</p>\n<p>Pensar qué quiero saber y elegir palabras clave para buscar.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Comprobar si una página es adecuada y fiable.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Comparar información de diferentes fuentes.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Explicar la información con mis propias palabras.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Utilizar imágenes respetando su procedencia y autoría.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Utilizar Internet y los dispositivos de forma segura y responsable.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Trabajar en equipo, respetar mi rol y dejar participar a los demás.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Intentar solucionar pequeños problemas técnicos antes de pedir ayuda.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Explicar a la clase lo que hemos investigado.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>Contar algo nuevo que he aprendido sobre Torreperogil.</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<p>☐</p>\n<h5><strong>Lo que mejor he aprendido en este proyecto es...</strong></h5>\n<h5><strong>Lo que todavía necesito practicar es...</strong></h5>\n<h5><strong>Una cosa que cambiaría o mejoraría del proyecto es...</strong></h5>\n<p>Realizaremos nuestra autoevaluación en Moodle Centros siguiendo las indicaciones de la maestra.</p>\n<p><strong>¡Enhorabuena, detectives! Cada nuevo aprendizaje es un pequeño tesoro que nos llevamos de esta aventura.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg633h-cdju3l1qo</odePageId>
+          <odeBlockId>block-mxksklv1-37c73rv7m</odeBlockId>
+          <odeIdeviceId>idevice-1797103431712-p70in9mln</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Instrumentos de evaluación del proyecto</strong></h3>
+<p>En este documento se recogen los instrumentos que utilizaremos durante el proyecto «Detectives digitales por Torreperogil».</p>
+<ul>
+<li>Rúbrica analítica de la maestra.</li>
+<li>Lista de cotejo de coevaluación entre grupos.</li>
+<li>Cuestionario de autoevaluación del alumnado.</li>
+</ul>
+<p>La evaluación será continua y nos permitirá conocer nuestros avances, detectar dificultades y mejorar nuestro aprendizaje durante todo el proyecto.</p>
+<p><a href="{{context_path}}/content/resources/Tarea_8_1_Instrumentos_de_evaluacion_Raquel_Carmona.docx-2.pdf" title="Tarea_8_1_Instrumentos_de_evaluacion_Raquel_Carmona.docx-2.pdf" target="_blank" rel="noopener"><em><strong title="Tarea_8_1_Instrumentos_de_evaluacion_Raquel_Carmona.docx-2.pdf">Consultar y descargar los instrumentos de evaluación (PDF).</strong></em></a></p>
+<p>Elaboración propia: Maestra Raquel Carmona.</p>
+<p>Licencia: Creative Commons CC BY-SA 4.0.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797103431712-p70in9mln","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Instrumentos de evaluación del proyecto</strong></h3>\n<p>En este documento se recogen los instrumentos que utilizaremos durante el proyecto «Detectives digitales por Torreperogil».</p>\n<ul>\n<li>Rúbrica analítica de la maestra.</li>\n<li>Lista de cotejo de coevaluación entre grupos.</li>\n<li>Cuestionario de autoevaluación del alumnado.</li>\n</ul>\n<p>La evaluación será continua y nos permitirá conocer nuestros avances, detectar dificultades y mejorar nuestro aprendizaje durante todo el proyecto.</p>\n<p><a href=\"{{context_path}}/content/resources/Tarea_8_1_Instrumentos_de_evaluacion_Raquel_Carmona.docx-2.pdf\" title=\"Tarea_8_1_Instrumentos_de_evaluacion_Raquel_Carmona.docx-2.pdf\" target=\"_blank\" rel=\"noopener\"><em><strong title=\"Tarea_8_1_Instrumentos_de_evaluacion_Raquel_Carmona.docx-2.pdf\">Consultar y descargar los instrumentos de evaluación (PDF).</strong></em></a></p>\n<p>Elaboración propia: Maestra Raquel Carmona.</p>\n<p>Licencia: Creative Commons CC BY-SA 4.0.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+      <odeBlockId>block-mxku4wwb-cabdd9d0f</odeBlockId>
+      <blockName>Orientaciones para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+          <odeBlockId>block-mxku4wwb-cabdd9d0f</odeBlockId>
+          <odeIdeviceId>idevice-1797105368458-y7njthyel</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Identificación del proyecto</strong></h3>
+<p><strong>Título: </strong>Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>
+<p><strong>Autora: </strong>Maestra Raquel Carmona.</p>
+<p><strong>Centro educativo:</strong> CEIP Nuestra Señora de la Misericordia, Torreperogil (Jaén).</p>
+<p><strong>Etapa: </strong>Educación Primaria.</p>
+<p><strong>Curso: </strong>4.ºA.</p>
+<p><strong>Edad del alumnado: </strong>9-10 años.</p>
+<p><strong>Temporalización: </strong>dos semanas, distribuidas en ocho sesiones, con una organización flexible.</p>
+<p><strong>Área principal: </strong>Conocimiento del Medio Natural, Social y Cultural.</p>
+<p><strong>Áreas relacionadas: </strong>Lengua Castellana y Literatura y Educación Artística.</p>
+<p><strong>Idioma:</strong> castellano.</p>
+<p><strong>Metodología: </strong>aprendizaje basado en proyectos y aprendizaje cooperativo.</p>
+<p><strong>Producto final: </strong>elaboración de una guía digital de Torreperogil realizada de forma cooperativa por el alumnado.</p>
+<p><strong>Herramientas digitales:</strong> Symbaloo, LibreOffice Writer, Openverse, Google Maps, OpenStreetMap, navegador web y Moodle Centros.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797105368458-y7njthyel","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Identificación del proyecto</strong></h3>\n<p><strong>Título: </strong>Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>\n<p><strong>Autora: </strong>Maestra Raquel Carmona.</p>\n<p><strong>Centro educativo:</strong> CEIP Nuestra Señora de la Misericordia, Torreperogil (Jaén).</p>\n<p><strong>Etapa: </strong>Educación Primaria.</p>\n<p><strong>Curso: </strong>4.ºA.</p>\n<p><strong>Edad del alumnado: </strong>9-10 años.</p>\n<p><strong>Temporalización: </strong>dos semanas, distribuidas en ocho sesiones, con una organización flexible.</p>\n<p><strong>Área principal: </strong>Conocimiento del Medio Natural, Social y Cultural.</p>\n<p><strong>Áreas relacionadas: </strong>Lengua Castellana y Literatura y Educación Artística.</p>\n<p><strong>Idioma:</strong> castellano.</p>\n<p><strong>Metodología: </strong>aprendizaje basado en proyectos y aprendizaje cooperativo.</p>\n<p><strong>Producto final: </strong>elaboración de una guía digital de Torreperogil realizada de forma cooperativa por el alumnado.</p>\n<p><strong>Herramientas digitales:</strong> Symbaloo, LibreOffice Writer, Openverse, Google Maps, OpenStreetMap, navegador web y Moodle Centros.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+          <odeBlockId>block-mxku4wwb-cabdd9d0f</odeBlockId>
+          <odeIdeviceId>idevice-1797105432425-r98ircw6s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Justificación y finalidad del proyecto</strong></h3>
+<p>He elegido Torreperogil como centro de interés porque considero que trabajar sobre el entorno cercano del alumnado puede despertar su curiosidad y aumentar su motivación.</p>
+<p>Con este proyecto pretendo que mis alumnos no solamente conozcan mejor su pueblo, su patrimonio, su historia y sus tradiciones, sino que también aprendan a utilizar la tecnología como una herramienta para investigar, aprender y crear.</p>
+<p>Quiero que sean capaces de buscar información, comprobar su fiabilidad, seleccionar las ideas importantes y explicar lo aprendido con sus propias palabras, evitando limitarse a copiar y pegar.</p>
+<p>También pretendo fomentar su autonomía ante pequeños problemas tecnológicos, el trabajo cooperativo, el respeto por la autoría de los contenidos y el uso seguro, crítico, saludable y responsable de Internet.</p>
+<p>El producto final dará sentido a todos estos aprendizajes, ya que el alumnado elaborará una guía digital sobre su propio pueblo que podrá compartir con la comunidad educativa en un entorno adecuado y seguro.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797105432425-r98ircw6s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Justificación y finalidad del proyecto</strong></h3>\n<p>He elegido Torreperogil como centro de interés porque considero que trabajar sobre el entorno cercano del alumnado puede despertar su curiosidad y aumentar su motivación.</p>\n<p>Con este proyecto pretendo que mis alumnos no solamente conozcan mejor su pueblo, su patrimonio, su historia y sus tradiciones, sino que también aprendan a utilizar la tecnología como una herramienta para investigar, aprender y crear.</p>\n<p>Quiero que sean capaces de buscar información, comprobar su fiabilidad, seleccionar las ideas importantes y explicar lo aprendido con sus propias palabras, evitando limitarse a copiar y pegar.</p>\n<p>También pretendo fomentar su autonomía ante pequeños problemas tecnológicos, el trabajo cooperativo, el respeto por la autoría de los contenidos y el uso seguro, crítico, saludable y responsable de Internet.</p>\n<p>El producto final dará sentido a todos estos aprendizajes, ya que el alumnado elaborará una guía digital sobre su propio pueblo que podrá compartir con la comunidad educativa en un entorno adecuado y seguro.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+          <odeBlockId>block-mxku4wwb-cabdd9d0f</odeBlockId>
+          <odeIdeviceId>idevice-1797105460916-8hh56s3mv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Metodología y organización del alumnado</strong></h3>
+<p>El proyecto se desarrollará mediante una metodología activa basada en el aprendizaje por proyectos, la investigación y el trabajo cooperativo.</p>
+<p>El alumnado será el protagonista de su aprendizaje y la maestra actuará como guía, ofreciendo los apoyos necesarios y favoreciendo una autonomía progresiva.</p>
+<h5><strong>Organización de los equipos</strong></h5>
+<p>Se realizarán agrupamientos flexibles y equipos cooperativos de tres o cuatro alumnos.</p>
+<p>Dentro de cada equipo se establecerán diferentes roles:</p>
+<ul>
+<li><strong>Buscador/a:</strong> localiza información utilizando los recursos seleccionados.</li>
+<li><strong>Lector/a:</strong> ayuda a comprender y seleccionar la información.</li>
+<li><strong>Redactor/a:</strong> organiza y redacta los textos.</li>
+<li><strong>Portavoz:</strong> comunica los descubrimientos del equipo.</li>
+</ul>
+<p>Los roles serán rotatorios para garantizar que todos los alumnos tengan la oportunidad de participar y utilizar los dispositivos digitales.</p>
+<h5><strong>Organización temporal y espacial</strong></h5>
+<p>El proyecto se desarrollará durante dos semanas, distribuidas en ocho sesiones.</p>
+<p>Utilizaremos principalmente el aula ordinaria, organizando las mesas según las necesidades de cada actividad y utilizando los ordenadores del centro, la pizarra digital y los materiales de apoyo.</p>
+<p>La temporalización será flexible y podrá adaptarse al ritmo del alumnado y a las posibles incidencias técnicas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797105460916-8hh56s3mv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Metodología y organización del alumnado</strong></h3>\n<p>El proyecto se desarrollará mediante una metodología activa basada en el aprendizaje por proyectos, la investigación y el trabajo cooperativo.</p>\n<p>El alumnado será el protagonista de su aprendizaje y la maestra actuará como guía, ofreciendo los apoyos necesarios y favoreciendo una autonomía progresiva.</p>\n<h5><strong>Organización de los equipos</strong></h5>\n<p>Se realizarán agrupamientos flexibles y equipos cooperativos de tres o cuatro alumnos.</p>\n<p>Dentro de cada equipo se establecerán diferentes roles:</p>\n<ul>\n<li><strong>Buscador/a:</strong> localiza información utilizando los recursos seleccionados.</li>\n<li><strong>Lector/a:</strong> ayuda a comprender y seleccionar la información.</li>\n<li><strong>Redactor/a:</strong> organiza y redacta los textos.</li>\n<li><strong>Portavoz:</strong> comunica los descubrimientos del equipo.</li>\n</ul>\n<p>Los roles serán rotatorios para garantizar que todos los alumnos tengan la oportunidad de participar y utilizar los dispositivos digitales.</p>\n<h5><strong>Organización temporal y espacial</strong></h5>\n<p>El proyecto se desarrollará durante dos semanas, distribuidas en ocho sesiones.</p>\n<p>Utilizaremos principalmente el aula ordinaria, organizando las mesas según las necesidades de cada actividad y utilizando los ordenadores del centro, la pizarra digital y los materiales de apoyo.</p>\n<p>La temporalización será flexible y podrá adaptarse al ritmo del alumnado y a las posibles incidencias técnicas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+          <odeBlockId>block-mxku4wwb-cabdd9d0f</odeBlockId>
+          <odeIdeviceId>idevice-1797105567103-dx5r4f1yj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</strong></h3>
+<p>Para realizar este proyecto tendré en cuenta los diferentes ritmos de aprendizaje, las necesidades educativas y el nivel de competencia digital de mi alumnado.</p>
+<h5><strong>Diferentes formas de presentar la información</strong></h5>
+<ul>
+<li>Utilizaré instrucciones breves, claras y secuenciadas.</li>
+<li>Combinaré explicaciones orales, textos, imágenes, mapas e infografías.</li>
+<li>Seleccionaré previamente recursos adecuados a la edad del alumnado.</li>
+<li>Leeré las instrucciones en voz alta cuando sea necesario.</li>
+<li>Incorporaré textos alternativos a las imágenes.</li>
+<li>Facilitaré materiales que puedan consultarse digitalmente o imprimirse.</li>
+</ul>
+<h5><strong>Diferentes formas de realizar las actividades</strong></h5>
+<ul>
+<li>Ofreceré más tiempo al alumnado que lo necesite.</li>
+<li>Dividiré las actividades complejas en pequeños pasos.</li>
+<li>Proporcionaré modelos, ejemplos y plantillas.</li>
+<li>Permitiré diferentes formas de expresar lo aprendido, mediante textos, dibujos, explicaciones orales o recursos digitales.</li>
+<li>Facilitaré el apoyo entre compañeros y el acompañamiento docente.</li>
+</ul>
+<h5><strong>Diferentes formas de motivar al alumnado</strong></h5>
+<ul>
+<li>Presentaré el proyecto como una misión de detectives digitales.</li>
+<li>Utilizaré elementos motivadores relacionados con Lectópolis.</li>
+<li>Favoreceré la participación mediante roles cooperativos y rotatorios.</li>
+<li>Reconoceré el esfuerzo, la constancia, la colaboración y los progresos individuales.</li>
+<li>Ofreceré un feedback positivo y orientado a la mejora.</li>
+</ul>
+<p>Mi intención es que todo el alumnado pueda participar en el proyecto, independientemente de sus dificultades o de su nivel inicial de competencia digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797105567103-dx5r4f1yj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</strong></h3>\n<p>Para realizar este proyecto tendré en cuenta los diferentes ritmos de aprendizaje, las necesidades educativas y el nivel de competencia digital de mi alumnado.</p>\n<h5><strong>Diferentes formas de presentar la información</strong></h5>\n<ul>\n<li>Utilizaré instrucciones breves, claras y secuenciadas.</li>\n<li>Combinaré explicaciones orales, textos, imágenes, mapas e infografías.</li>\n<li>Seleccionaré previamente recursos adecuados a la edad del alumnado.</li>\n<li>Leeré las instrucciones en voz alta cuando sea necesario.</li>\n<li>Incorporaré textos alternativos a las imágenes.</li>\n<li>Facilitaré materiales que puedan consultarse digitalmente o imprimirse.</li>\n</ul>\n<h5><strong>Diferentes formas de realizar las actividades</strong></h5>\n<ul>\n<li>Ofreceré más tiempo al alumnado que lo necesite.</li>\n<li>Dividiré las actividades complejas en pequeños pasos.</li>\n<li>Proporcionaré modelos, ejemplos y plantillas.</li>\n<li>Permitiré diferentes formas de expresar lo aprendido, mediante textos, dibujos, explicaciones orales o recursos digitales.</li>\n<li>Facilitaré el apoyo entre compañeros y el acompañamiento docente.</li>\n</ul>\n<h5><strong>Diferentes formas de motivar al alumnado</strong></h5>\n<ul>\n<li>Presentaré el proyecto como una misión de detectives digitales.</li>\n<li>Utilizaré elementos motivadores relacionados con Lectópolis.</li>\n<li>Favoreceré la participación mediante roles cooperativos y rotatorios.</li>\n<li>Reconoceré el esfuerzo, la constancia, la colaboración y los progresos individuales.</li>\n<li>Ofreceré un feedback positivo y orientado a la mejora.</li>\n</ul>\n<p>Mi intención es que todo el alumnado pueda participar en el proyecto, independientemente de sus dificultades o de su nivel inicial de competencia digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg6dcc-ymmmjn75x</odePageId>
+          <odeBlockId>block-mxku4wwb-cabdd9d0f</odeBlockId>
+          <odeIdeviceId>idevice-1797105667644-22apk20x1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Concreción curricular y criterios de evaluación</p>
+<p>Las actividades del proyecto están relacionadas con los criterios de evaluación de 4.º de Educación Primaria del área de Conocimiento del Medio Natural, Social y Cultural.</p>
+<p>Relación de las tareas con los criterios de evaluación</p>
+<p><strong>Tarea 1. ¿Conocemos de verdad Torreperogil?</strong></p>
+<p>Criterio de evaluación: 2.1.b.</p>
+<p><strong>Tarea 2. Aprendemos a investigar de forma segura.</strong></p>
+<p>Criterio de evaluación: 1.1.b.</p>
+<p><strong>Tarea 3. Investigamos sobre Torreperogil.</strong></p>
+<p>Criterio de evaluación: 2.2.b.</p>
+<p><strong>Tarea 4. Localizamos y conocemos nuestro patrimonio.</strong></p>
+<p>Criterio de evaluación: 5.1.b.</p>
+<p><strong>Tarea 5. Buscamos imágenes que podamos utilizar.</strong></p>
+<p>Criterio de evaluación: 1.1.b.</p>
+<p><strong>Tarea 6. Creamos nuestra parte de la guía digital.</strong></p>
+<p>Criterio de evaluación: 1.1.b.</p>
+<p><strong>Tarea 7. Revisamos antes de publicar.</strong></p>
+<p>Criterio de evaluación: 2.2.b.</p>
+<p><strong>Tarea 8. Presentamos nuestra guía de Torreperogil.</strong></p>
+<p>Criterio de evaluación: 2.5.b.</p>
+<p>Las ocho tareas se distribuyen a lo largo de las ocho sesiones de la línea temporal. Algunas tareas se desarrollan conjuntamente en una misma sesión y otras, como la investigación, se distribuyen en varias sesiones.</p>
+<p>En el siguiente documento se desarrolla la relación completa entre las tareas, los criterios de evaluación, los agrupamientos, la duración aproximada y las herramientas digitales utilizadas.</p>
+<h6><a href="{{context_path}}/content/resources/6.1. Asociamos tareas a Criterios de evaluación-1.pdf" title="6.1. Asociamos tareas a Criterios de evaluación-1.pdf" target="_blank" rel="noopener"><strong title="6.1. Asociamos tareas a Criterios de evaluación-1.pdf">Consultar y descargar el documento de concreción curricular y criterios de evaluación (PDF).</strong></a></h6>
+<p>Elaboración propia: Maestra Raquel Carmona.</p>
+<p>Licencia: CC BY-SA 4.0.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797105667644-22apk20x1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Concreción curricular y criterios de evaluación</p>\n<p>Las actividades del proyecto están relacionadas con los criterios de evaluación de 4.º de Educación Primaria del área de Conocimiento del Medio Natural, Social y Cultural.</p>\n<p>Relación de las tareas con los criterios de evaluación</p>\n<p><strong>Tarea 1. ¿Conocemos de verdad Torreperogil?</strong></p>\n<p>Criterio de evaluación: 2.1.b.</p>\n<p><strong>Tarea 2. Aprendemos a investigar de forma segura.</strong></p>\n<p>Criterio de evaluación: 1.1.b.</p>\n<p><strong>Tarea 3. Investigamos sobre Torreperogil.</strong></p>\n<p>Criterio de evaluación: 2.2.b.</p>\n<p><strong>Tarea 4. Localizamos y conocemos nuestro patrimonio.</strong></p>\n<p>Criterio de evaluación: 5.1.b.</p>\n<p><strong>Tarea 5. Buscamos imágenes que podamos utilizar.</strong></p>\n<p>Criterio de evaluación: 1.1.b.</p>\n<p><strong>Tarea 6. Creamos nuestra parte de la guía digital.</strong></p>\n<p>Criterio de evaluación: 1.1.b.</p>\n<p><strong>Tarea 7. Revisamos antes de publicar.</strong></p>\n<p>Criterio de evaluación: 2.2.b.</p>\n<p><strong>Tarea 8. Presentamos nuestra guía de Torreperogil.</strong></p>\n<p>Criterio de evaluación: 2.5.b.</p>\n<p>Las ocho tareas se distribuyen a lo largo de las ocho sesiones de la línea temporal. Algunas tareas se desarrollan conjuntamente en una misma sesión y otras, como la investigación, se distribuyen en varias sesiones.</p>\n<p>En el siguiente documento se desarrolla la relación completa entre las tareas, los criterios de evaluación, los agrupamientos, la duración aproximada y las herramientas digitales utilizadas.</p>\n<h6><a href=\"{{context_path}}/content/resources/6.1. Asociamos tareas a Criterios de evaluación-1.pdf\" title=\"6.1. Asociamos tareas a Criterios de evaluación-1.pdf\" target=\"_blank\" rel=\"noopener\"><strong title=\"6.1. Asociamos tareas a Criterios de evaluación-1.pdf\">Consultar y descargar el documento de concreción curricular y criterios de evaluación (PDF).</strong></a></h6>\n<p>Elaboración propia: Maestra Raquel Carmona.</p>\n<p>Licencia: CC BY-SA 4.0.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y descarga</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+      <odeBlockId>block-mxkv1yg8-577o9b65e</odeBlockId>
+      <blockName>Autoría, fuentes y licencia del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+          <odeBlockId>block-mxkv1yg8-577o9b65e</odeBlockId>
+          <odeIdeviceId>idevice-1797106910119-ocn4gugbk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Créditos del proyecto</strong></h3>
+<p><strong>Título:</strong> Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>
+<p><strong>Autora: </strong>Raquel Carmona de la Torre.</p>
+<p><strong>Centro educativo:</strong> CEIP Nuestra Señora de la Misericordia.</p>
+<p><strong>Localidad:</strong> Torreperogil (Jaén).</p>
+<p><strong>Etapa educativa: </strong>Educación Primaria.</p>
+<p><strong>Curso:</strong> 4.ºA.</p>
+<p><strong>Curso escolar:</strong> 2026/2027.</p>
+<p><strong>Área principal:</strong> Conocimiento del Medio Natural, Social y Cultural.</p>
+<p><strong>Áreas relacionadas:</strong> Lengua Castellana y Literatura y Educación Artística.</p>
+<p><strong>Fecha de elaboración:</strong> diciembre de 2026.</p>
+<p><strong>Versión: </strong>1.0.</p>
+<p>Este recurso educativo ha sido elaborado en el marco del curso de formación de Competencia Digital Docente, nivel B2.</p>
+<p>Su finalidad es favorecer el desarrollo de la competencia digital del alumnado mediante la investigación del entorno cercano, el aprendizaje cooperativo y la creación de una guía digital sobre Torreperogil.</p>
+<p>El proyecto se integra en Lectópolis, una iniciativa de aula que pretende fomentar la motivación, la curiosidad, la autonomía y el disfrute del aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797106910119-ocn4gugbk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Créditos del proyecto</strong></h3>\n<p><strong>Título:</strong> Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>\n<p><strong>Autora: </strong>Raquel Carmona de la Torre.</p>\n<p><strong>Centro educativo:</strong> CEIP Nuestra Señora de la Misericordia.</p>\n<p><strong>Localidad:</strong> Torreperogil (Jaén).</p>\n<p><strong>Etapa educativa: </strong>Educación Primaria.</p>\n<p><strong>Curso:</strong> 4.ºA.</p>\n<p><strong>Curso escolar:</strong> 2026/2027.</p>\n<p><strong>Área principal:</strong> Conocimiento del Medio Natural, Social y Cultural.</p>\n<p><strong>Áreas relacionadas:</strong> Lengua Castellana y Literatura y Educación Artística.</p>\n<p><strong>Fecha de elaboración:</strong> diciembre de 2026.</p>\n<p><strong>Versión: </strong>1.0.</p>\n<p>Este recurso educativo ha sido elaborado en el marco del curso de formación de Competencia Digital Docente, nivel B2.</p>\n<p>Su finalidad es favorecer el desarrollo de la competencia digital del alumnado mediante la investigación del entorno cercano, el aprendizaje cooperativo y la creación de una guía digital sobre Torreperogil.</p>\n<p>El proyecto se integra en Lectópolis, una iniciativa de aula que pretende fomentar la motivación, la curiosidad, la autonomía y el disfrute del aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+          <odeBlockId>block-mxkv1yg8-577o9b65e</odeBlockId>
+          <odeIdeviceId>idevice-1797106973708-wj3l9vd8g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><strong>Autoría y fuentes de información</strong></h3>
+<p>El diseño didáctico, la planificación de las actividades, la selección de recursos, la línea temporal y los instrumentos de evaluación han sido elaborados por la maestra Raquel Carmona de la Torre.</p>
+<p>Para el desarrollo del proyecto se han seleccionado las siguientes herramientas y recursos digitales:</p>
+<ul>
+<li>Symbaloo: organización y curación de recursos educativos para el alumnado.</li>
+<li>Padlet: organización de recursos y herramientas para el profesorado.</li>
+<li>Internet Segura for Kids (IS4K): recursos sobre seguridad digital y protección de menores en Internet.</li>
+<li>Openverse: búsqueda de imágenes con licencias abiertas.</li>
+<li>Google Maps y OpenStreetMap: localización geográfica y conocimiento del entorno.</li>
+<li>LibreOffice Writer: elaboración de documentos y contenidos digitales.</li>
+<li>LibreOffice Calc: registro y análisis de los resultados de evaluación.</li>
+<li>Moodle Centros: entorno educativo para compartir recursos y realizar actividades.</li>
+<li>eXeLearning: creación y edición del presente recurso educativo.</li>
+</ul>
+<p>Se han utilizado herramientas de inteligencia artificial generativa como apoyo para la elaboración y revisión de determinados textos y elementos gráficos, bajo la supervisión y revisión docente.</p>
+<p>Los recursos externos pertenecen a sus respectivos autores y mantienen sus propias condiciones de uso y licencias.</p>
+<p>Se respetarán los derechos de autor, la propiedad intelectual, la privacidad y la protección de los datos personales del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797106973708-wj3l9vd8g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><strong>Autoría y fuentes de información</strong></h3>\n<p>El diseño didáctico, la planificación de las actividades, la selección de recursos, la línea temporal y los instrumentos de evaluación han sido elaborados por la maestra Raquel Carmona de la Torre.</p>\n<p>Para el desarrollo del proyecto se han seleccionado las siguientes herramientas y recursos digitales:</p>\n<ul>\n<li>Symbaloo: organización y curación de recursos educativos para el alumnado.</li>\n<li>Padlet: organización de recursos y herramientas para el profesorado.</li>\n<li>Internet Segura for Kids (IS4K): recursos sobre seguridad digital y protección de menores en Internet.</li>\n<li>Openverse: búsqueda de imágenes con licencias abiertas.</li>\n<li>Google Maps y OpenStreetMap: localización geográfica y conocimiento del entorno.</li>\n<li>LibreOffice Writer: elaboración de documentos y contenidos digitales.</li>\n<li>LibreOffice Calc: registro y análisis de los resultados de evaluación.</li>\n<li>Moodle Centros: entorno educativo para compartir recursos y realizar actividades.</li>\n<li>eXeLearning: creación y edición del presente recurso educativo.</li>\n</ul>\n<p>Se han utilizado herramientas de inteligencia artificial generativa como apoyo para la elaboración y revisión de determinados textos y elementos gráficos, bajo la supervisión y revisión docente.</p>\n<p>Los recursos externos pertenecen a sus respectivos autores y mantienen sus propias condiciones de uso y licencias.</p>\n<p>Se respetarán los derechos de autor, la propiedad intelectual, la privacidad y la protección de los datos personales del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+          <odeBlockId>block-mxkv1yg8-577o9b65e</odeBlockId>
+          <odeIdeviceId>idevice-1797107032229-52xl25y0e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Licencia de uso</p>
+<p>Los contenidos originales de este recurso educativo se distribuyen bajo la licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p>Esta licencia permite:</p>
+<p>Compartir, copiar y redistribuir el material.</p>
+<p>Adaptar, modificar y transformar sus contenidos.</p>
+<p>Reutilizar el recurso en otros contextos educativos.</p>
+<p>Siempre que se respeten las siguientes condiciones:</p>
+<p><strong>Atribución</strong>: se debe reconocer adecuadamente la autoría del recurso.</p>
+<p><strong>Compartir Igual</strong>: si se modifica o adapta el material, deberá distribuirse bajo la misma licencia.</p>
+<p>Los materiales pertenecientes a terceros quedan sujetos a sus respectivas licencias y condiciones de uso.</p>
+<p><strong>Autoría</strong>: Raquel Carmona de la Torre.</p>
+<p><strong>Recurso educativo</strong>: Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>
+<h5><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener"><strong title="">Consultar las condiciones de la licencia Creative Commons CC BY-SA 4.0.</strong></a></h5>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797107032229-52xl25y0e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Licencia de uso</p>\n<p>Los contenidos originales de este recurso educativo se distribuyen bajo la licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p>Esta licencia permite:</p>\n<p>Compartir, copiar y redistribuir el material.</p>\n<p>Adaptar, modificar y transformar sus contenidos.</p>\n<p>Reutilizar el recurso en otros contextos educativos.</p>\n<p>Siempre que se respeten las siguientes condiciones:</p>\n<p><strong>Atribución</strong>: se debe reconocer adecuadamente la autoría del recurso.</p>\n<p><strong>Compartir Igual</strong>: si se modifica o adapta el material, deberá distribuirse bajo la misma licencia.</p>\n<p>Los materiales pertenecientes a terceros quedan sujetos a sus respectivas licencias y condiciones de uso.</p>\n<p><strong>Autoría</strong>: Raquel Carmona de la Torre.</p>\n<p><strong>Recurso educativo</strong>: Detectives digitales por Torreperogil: conocemos nuestro pueblo.</p>\n<h5><a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" rel=\"noopener\"><strong title=\"\">Consultar las condiciones de la licencia Creative Commons CC BY-SA 4.0.</strong></a></h5>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+      <odeBlockId>block-mxlp0zl7-xvpm60vu2</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxkg6mdl-2t9nh9wri</odePageId>
+          <odeBlockId>block-mxlp0zl7-xvpm60vu2</odeBlockId>
+          <odeIdeviceId>idevice-1797157184269-8az9nqac0</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Detectives digitales por Torreperogil: conocemos nuestro pueblo</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Proyecto para investigar el patrimonio, historia y tradiciones de Torreperogil desarrollando la competencia digital mediante búsqueda crítica, trabajo cooperativo y creación de una guía digital; y licencia: la que finalmente elijas para tus materiales.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Raquel Carmona de la Torre </span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
